@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vagas em Creche — Mato Grosso do Sul 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#1E3A5F; --azul2:#2A5298; --azul3:#0891B2;
+  --verde:#15803D; --verde2:#22C55E;
+  --vermelho:#DC2626; --vermelho2:#FCA5A5;
+  --laranja:#E07030; --ouro:#F59E0B;
+  --cinza1:#F0F4F8; --cinza2:#E2E8F0; --cinza3:#94A3B8; --cinza4:#475569;
+  --branco:#FFFFFF; --escuro:#0D1B2E;
+  --fonte-titulo:'Playfair Display',serif;
+  --fonte-corpo:'DM Sans',sans-serif;
+  --fonte-mono:'DM Mono',monospace;
+  --r:12px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--fonte-corpo);background:var(--branco);color:var(--azul);overflow-x:hidden;}
+
+/* ──────── HERO ──────── */
+.hero{
+  min-height:100vh;
+  background:linear-gradient(135deg,var(--escuro) 0%,var(--azul) 55%,#0e3460 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;padding:2rem;text-align:center;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 80% 60% at 70% 30%,rgba(8,145,178,.18) 0%,transparent 70%),
+             radial-gradient(ellipse 50% 40% at 20% 80%,rgba(245,158,11,.10) 0%,transparent 60%);
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:50px;padding:.45rem 1.2rem;font-size:.8rem;letter-spacing:.08em;
+  text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:2rem;
+  backdrop-filter:blur(8px);
+  animation:fadeDown .8s ease both;
+}
+.hero h1{
+  font-family:var(--fonte-titulo);font-size:clamp(2.8rem,7vw,5.5rem);
+  color:#fff;line-height:1.08;max-width:900px;margin:0 auto 1.5rem;
+  animation:fadeUp .9s ease .15s both;
+}
+.hero h1 span{color:var(--ouro);}
+.hero-sub{
+  font-size:clamp(1rem,2vw,1.25rem);color:rgba(255,255,255,.65);
+  max-width:600px;line-height:1.7;margin:0 auto 3rem;
+  animation:fadeUp .9s ease .3s both;
+}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center;margin-bottom:3rem;
+  animation:fadeUp .9s ease .45s both;
+}
+.hstat{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--r);padding:1.4rem 2rem;backdrop-filter:blur(10px);
+  text-align:center;min-width:160px;
+  transition:transform .2s,background .2s;
+}
+.hstat:hover{transform:translateY(-4px);background:rgba(255,255,255,.12);}
+.hstat-val{font-family:var(--fonte-titulo);font-size:2.2rem;color:var(--ouro);line-height:1;}
+.hstat-lbl{font-size:.78rem;color:rgba(255,255,255,.6);margin-top:.4rem;letter-spacing:.04em;}
+.scroll-hint{
+  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:.4rem;
+  color:rgba(255,255,255,.4);font-size:.75rem;letter-spacing:.06em;
+  animation:pulse 2s ease infinite;
+}
+.scroll-hint::after{
+  content:'';display:block;width:1px;height:40px;
+  background:linear-gradient(to bottom,rgba(255,255,255,.3),transparent);
+}
+
+/* ──────── SEÇÕES ──────── */
+section{padding:5rem 1.5rem;}
+.container{max-width:1200px;margin:0 auto;}
+.section-label{
+  font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--azul3);font-weight:600;margin-bottom:.8rem;
+}
+.section-title{
+  font-family:var(--fonte-titulo);font-size:clamp(1.8rem,4vw,2.8rem);
+  color:var(--azul);line-height:1.15;margin-bottom:.8rem;
+}
+.section-sub{font-size:1.05rem;color:var(--cinza4);max-width:540px;line-height:1.7;}
+
+/* ──────── INDICADORES PRINCIPAIS ──────── */
+.indicadores{background:var(--cinza1);}
+.cards-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:1.5rem;margin-top:3rem;
+}
+.card{
+  background:var(--branco);border-radius:var(--r);padding:1.8rem;
+  border-left:4px solid var(--azul2);
+  box-shadow:0 2px 12px rgba(30,58,95,.06);
+  transition:transform .2s,box-shadow .2s;
+  opacity:0;transform:translateY(24px);
+}
+.card.visible{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease,box-shadow .2s;}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 32px rgba(30,58,95,.12);}
+.card.c-vermelho{border-left-color:var(--vermelho);}
+.card.c-verde{border-left-color:var(--verde);}
+.card.c-laranja{border-left-color:var(--laranja);}
+.card.c-ciano{border-left-color:var(--azul3);}
+.card.c-ouro{border-left-color:var(--ouro);}
+.card-val{font-family:var(--fonte-titulo);font-size:2.4rem;line-height:1;margin-bottom:.5rem;}
+.card-val.v-vermelho{color:var(--vermelho);}
+.card-val.v-verde{color:var(--verde);}
+.card-val.v-laranja{color:var(--laranja);}
+.card-val.v-ciano{color:var(--azul3);}
+.card-val.v-ouro{color:var(--ouro);}
+.card-val.v-azul{color:var(--azul2);}
+.card-lbl{font-size:.9rem;color:var(--cinza4);line-height:1.4;}
+.card-fonte{font-size:.72rem;color:var(--cinza3);margin-top:.8rem;font-family:var(--fonte-mono);}
+
+/* ──────── BARRAS DE COBERTURA ESTADUAL ──────── */
+.evolucao{background:var(--branco);}
+.evol-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:3rem;
+  align-items:center;margin-top:3rem;
+}
+@media(max-width:768px){.evol-row{grid-template-columns:1fr;}}
+.pct-display{
+  display:flex;align-items:baseline;gap:.5rem;margin-bottom:.5rem;
+}
+.pct-big{font-family:var(--fonte-titulo);font-size:5rem;line-height:1;}
+.pct-year{font-size:1rem;color:var(--cinza3);font-family:var(--fonte-mono);}
+.pct-arrow{
+  display:flex;align-items:center;gap:1rem;margin:1.5rem 0;
+  font-family:var(--fonte-mono);font-size:.85rem;color:var(--cinza4);
+}
+.arrow-line{flex:1;height:2px;background:linear-gradient(to right,var(--azul3),var(--verde2));}
+.arrow-tip{color:var(--verde);font-size:1.2rem;}
+.pct-gain{
+  display:inline-block;background:#DCFCE7;color:var(--verde);
+  border-radius:50px;padding:.35rem 1rem;font-family:var(--fonte-mono);
+  font-size:.85rem;font-weight:500;
+}
+.meta-bar-wrap{margin-top:2rem;}
+.meta-bar-lbl{display:flex;justify-content:space-between;font-size:.8rem;color:var(--cinza4);margin-bottom:.5rem;}
+.meta-bar-track{background:var(--cinza2);border-radius:50px;height:14px;overflow:visible;position:relative;}
+.meta-bar-fill{
+  height:100%;border-radius:50px;width:0;
+  background:linear-gradient(to right,var(--azul2),var(--azul3));
+  transition:width 1.4s cubic-bezier(.4,0,.2,1) .3s;
+  position:relative;overflow:hidden;
+}
+.meta-bar-meta{
+  position:absolute;top:-4px;bottom:-4px;
+  width:3px;background:var(--ouro);border-radius:2px;
+  left:50%;transform:translateX(-50%);
+  z-index:2;
+}
+.meta-bar-meta-lbl{
+  position:absolute;top:-1.6rem;left:50%;transform:translateX(-50%);
+  font-size:.7rem;color:var(--ouro);white-space:nowrap;font-family:var(--fonte-mono);
+}
+
+/* ──────── CATEGORIAS ──────── */
+.categorias{background:var(--cinza1);}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.5rem;}
+@media(max-width:900px){.cat-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:500px){.cat-grid{grid-template-columns:1fr;}}
+.cat-card{
+  border-radius:var(--r);padding:1.5rem;text-align:center;
+  transition:transform .2s,box-shadow .2s;cursor:pointer;
+  position:relative;
+}
+.cat-card:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(30,58,95,.13);}
+.cat-card::after{
+  content:'Ver municípios →';
+  display:block;margin-top:.9rem;
+  font-size:.72rem;font-weight:600;letter-spacing:.04em;
+  opacity:.6;transition:opacity .15s;
+}
+.cat-card:hover::after{opacity:1;}
+.cat-card.alta{background:#DCFCE7;border:2px solid #86EFAC;}
+.cat-card.adequada{background:#DBEAFE;border:2px solid #93C5FD;}
+.cat-card.moderada{background:#E0E7FF;border:2px solid #A5B4FC;}
+.cat-card.critica{background:#FEE2E2;border:2px solid #FCA5A5;}
+.cat-n{font-family:var(--fonte-titulo);font-size:3.2rem;margin-bottom:.3rem;}
+.cat-card.alta .cat-n{color:var(--verde);}
+.cat-card.adequada .cat-n{color:#2563EB;}
+.cat-card.moderada .cat-n{color:#4F46E5;}
+.cat-card.critica .cat-n{color:var(--vermelho);}
+.cat-lbl{font-size:.85rem;font-weight:600;margin-bottom:.3rem;}
+.cat-faixa{font-family:var(--fonte-mono);font-size:.75rem;color:var(--cinza4);}
+.cat-desc{font-size:.75rem;color:var(--cinza4);margin-top:.5rem;line-height:1.5;}
+.cat-card.alta .cat-lbl{color:var(--verde);}
+.cat-card.adequada .cat-lbl{color:#2563EB;}
+.cat-card.moderada .cat-lbl{color:#4F46E5;}
+.cat-card.critica .cat-lbl{color:var(--vermelho);}
+
+/* ──────── MODAL DE CATEGORIA ──────── */
+.cat-modal-overlay{
+  position:fixed;inset:0;z-index:1001;
+  background:rgba(13,27,46,.7);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;padding:1rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.cat-modal-overlay.open{opacity:1;pointer-events:all;}
+.cat-modal{
+  background:var(--branco);border-radius:20px;
+  width:100%;max-width:640px;max-height:85vh;overflow-y:auto;
+  box-shadow:0 32px 80px rgba(13,27,46,.35);
+  transform:translateY(30px) scale(.97);
+  transition:transform .3s cubic-bezier(.34,1.56,.64,1);
+  position:relative;
+}
+.cat-modal-overlay.open .cat-modal{transform:none;}
+.cat-modal-header{padding:1.8rem 2rem 1.2rem;border-bottom:1px solid var(--cinza2);}
+.cat-modal-title{font-family:var(--fonte-titulo);font-size:1.6rem;color:var(--azul);margin-bottom:.3rem;}
+.cat-modal-sub{font-size:.82rem;color:var(--cinza4);}
+.cat-modal-body{padding:1.2rem 2rem 2rem;}
+.cat-mun-list{display:flex;flex-direction:column;gap:.5rem;margin-top:1rem;}
+.cat-mun-item{
+  display:flex;align-items:center;gap:1rem;padding:.7rem 1rem;
+  border-radius:10px;background:var(--cinza1);cursor:pointer;
+  transition:background .12s;
+}
+.cat-mun-item:hover{background:var(--cinza2);}
+.cat-mun-pos{font-family:var(--fonte-mono);font-size:.75rem;color:var(--cinza3);min-width:24px;}
+.cat-mun-nome{flex:1;font-weight:500;font-size:.88rem;}
+.cat-mun-bar-wrap{width:80px;height:7px;background:var(--cinza2);border-radius:4px;overflow:hidden;}
+.cat-mun-bar{height:100%;border-radius:4px;}
+.cat-mun-pct{font-family:var(--fonte-mono);font-size:.82rem;font-weight:600;min-width:52px;text-align:right;}
+.cat-modal-close{
+  position:absolute;top:1.2rem;right:1.2rem;
+  background:var(--cinza2);border:none;border-radius:50%;
+  width:36px;height:36px;cursor:pointer;font-size:1.2rem;color:var(--cinza4);
+  display:flex;align-items:center;justify-content:center;
+  transition:background .15s,color .15s;
+}
+.cat-modal-close:hover{background:var(--azul);color:#fff;}
+
+/* ──────── TABELA DE MUNICÍPIOS ──────── */
+.municipios-sec{background:var(--branco);}
+.filtros{
+  display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 1.5rem;
+  align-items:center;
+}
+.filtro-btn{
+  padding:.5rem 1.2rem;border-radius:50px;border:2px solid var(--cinza2);
+  background:var(--branco);cursor:pointer;font-family:var(--fonte-corpo);
+  font-size:.82rem;font-weight:500;color:var(--cinza4);transition:all .15s;
+}
+.filtro-btn:hover,.filtro-btn.ativo{
+  background:var(--azul);color:#fff;border-color:var(--azul);
+}
+.filtro-btn.ativo.alta{background:var(--verde);border-color:var(--verde);}
+.filtro-btn.ativo.adequada{background:#2563EB;border-color:#2563EB;}
+.filtro-btn.ativo.moderada{background:#4F46E5;border-color:#4F46E5;}
+.filtro-btn.ativo.critica{background:var(--vermelho);border-color:var(--vermelho);}
+.busca-wrap{margin-left:auto;}
+.busca{
+  padding:.5rem 1rem;border-radius:50px;border:2px solid var(--cinza2);
+  font-family:var(--fonte-corpo);font-size:.85rem;width:220px;outline:none;
+  transition:border-color .15s;
+}
+.busca:focus{border-color:var(--azul2);}
+.table-wrap{overflow-x:auto;border-radius:var(--r);box-shadow:0 2px 16px rgba(30,58,95,.07);}
+table{width:100%;border-collapse:collapse;font-size:.85rem;}
+thead th{
+  background:var(--azul);color:#fff;padding:.9rem 1rem;text-align:left;
+  font-weight:500;font-size:.78rem;letter-spacing:.04em;white-space:nowrap;
+}
+thead th:first-child{border-radius:var(--r) 0 0 0;}
+thead th:last-child{border-radius:0 var(--r) 0 0;}
+tbody tr{transition:background .12s;}
+tbody tr:hover{background:#F0F7FF;}
+tbody tr:nth-child(even){background:var(--cinza1);}
+tbody tr:nth-child(even):hover{background:#E8F0FA;}
+td{padding:.75rem 1rem;border-bottom:1px solid var(--cinza2);color:var(--azul);white-space:nowrap;}
+td.mun-nome{font-weight:500;white-space:normal;min-width:160px;}
+.bar-cell{display:flex;align-items:center;gap:.6rem;}
+.bar-mini{height:8px;border-radius:4px;min-width:4px;max-width:100px;flex-shrink:0;}
+.pct-text{font-family:var(--fonte-mono);font-size:.8rem;font-weight:500;}
+.badge-cat{
+  display:inline-block;padding:.25rem .7rem;border-radius:50px;
+  font-size:.7rem;font-weight:600;letter-spacing:.03em;white-space:nowrap;
+}
+.badge-alta{background:#DCFCE7;color:var(--verde);}
+.badge-adequada{background:#DBEAFE;color:#2563EB;}
+.badge-moderada{background:#E0E7FF;color:#4F46E5;}
+.badge-critica{background:#FEE2E2;color:var(--vermelho);}
+.var-pos{color:var(--verde);font-family:var(--fonte-mono);font-size:.8rem;}
+.var-neg{color:var(--vermelho);font-family:var(--fonte-mono);font-size:.8rem;}
+.var-neu{color:var(--cinza3);font-family:var(--fonte-mono);font-size:.8rem;}
+.def-num{font-family:var(--fonte-mono);font-size:.82rem;color:var(--vermelho);}
+.tcount{font-size:.82rem;color:var(--cinza3);margin-top:.8rem;font-family:var(--fonte-mono);}
+
+/* ──────── TOP/BOTTOM RANKINGS ──────── */
+.ranking{background:var(--cinza1);}
+.rank-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2.5rem;}
+@media(max-width:768px){.rank-grid{grid-template-columns:1fr;}}
+.rank-box{background:var(--branco);border-radius:var(--r);overflow:hidden;box-shadow:0 2px 12px rgba(30,58,95,.07);}
+.rank-header{padding:1rem 1.5rem;font-weight:600;font-size:.9rem;letter-spacing:.03em;}
+.rank-header.top{background:linear-gradient(135deg,var(--verde) 0%,#059669 100%);color:#fff;}
+.rank-header.bot{background:linear-gradient(135deg,var(--vermelho) 0%,#B91C1C 100%);color:#fff;}
+.rank-row{
+  display:flex;align-items:center;padding:.9rem 1.5rem;gap:1rem;
+  border-bottom:1px solid var(--cinza2);transition:background .12s;
+}
+.rank-row:hover{background:var(--cinza1);}
+.rank-row:last-child{border-bottom:none;}
+.rank-pos{
+  font-family:var(--fonte-mono);font-size:.8rem;color:var(--cinza3);
+  min-width:24px;text-align:right;
+}
+.rank-nome{flex:1;font-weight:500;font-size:.88rem;}
+.rank-bar-wrap{width:110px;height:8px;background:var(--cinza2);border-radius:4px;overflow:hidden;}
+.rank-bar{height:100%;border-radius:4px;}
+.rank-bar.verde{background:linear-gradient(to right,var(--verde),var(--verde2));}
+.rank-bar.vermelho{background:linear-gradient(to right,var(--vermelho2),var(--vermelho));}
+.rank-pct{font-family:var(--fonte-titulo);font-size:1.1rem;min-width:52px;text-align:right;}
+.rank-pct.verde{color:var(--verde);}
+.rank-pct.vermelho{color:var(--vermelho);}
+
+/* ──────── DÉFICIT ──────── */
+.deficit{background:var(--escuro);color:#fff;}
+.deficit .section-title{color:#fff;}
+.deficit .section-sub{color:rgba(255,255,255,.6);}
+.deficit-cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1.5rem;margin:3rem 0;
+}
+.dcard{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);
+  border-radius:var(--r);padding:2rem;backdrop-filter:blur(10px);
+  transition:transform .2s,background .2s;
+}
+.dcard:hover{transform:translateY(-4px);background:rgba(255,255,255,.10);}
+.dcard-val{font-family:var(--fonte-titulo);font-size:2.6rem;line-height:1;margin-bottom:.5rem;}
+.dcard-val.lj{color:var(--laranja);}
+.dcard-val.az{color:var(--azul3);}
+.dcard-val.vd{color:var(--verde2);}
+.dcard-val.od{color:var(--ouro);}
+.dcard-lbl{font-size:.88rem;color:rgba(255,255,255,.6);line-height:1.5;}
+.def-top{margin-top:1.5rem;}
+.def-top-title{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.45);margin-bottom:1rem;}
+.def-row{
+  display:flex;align-items:center;gap:1rem;padding:.65rem 0;
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.def-row:last-child{border-bottom:none;}
+.def-rank{font-family:var(--fonte-mono);font-size:.75rem;color:rgba(255,255,255,.3);min-width:20px;}
+.def-nome{flex:1;font-size:.9rem;color:rgba(255,255,255,.85);}
+.def-val{font-family:var(--fonte-mono);font-size:.88rem;color:var(--laranja);font-weight:500;}
+
+/* ──────── FOOTER ──────── */
+footer{
+  background:var(--escuro);border-top:1px solid rgba(255,255,255,.07);
+  padding:2.5rem 1.5rem;text-align:center;
+  font-size:.8rem;color:rgba(255,255,255,.35);line-height:1.8;
+}
+footer strong{color:rgba(255,255,255,.55);}
+
+/* ──────── ANIMAÇÕES ──────── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:none;}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px);}to{opacity:1;transform:none;}}
+@keyframes pulse{0%,100%{opacity:.5;}50%{opacity:1;}}
+
+/* ──────── UTIL ──────── */
+.hidden-row{display:none!important;}
+.num{font-family:var(--fonte-mono);}
+
+/* ──────── BOTÃO RANKING COMPLETO ──────── */
+.btn-ranking-completo{
+  display:inline-flex;align-items:center;gap:.6rem;
+  padding:.75rem 2rem;border-radius:50px;
+  background:var(--azul);color:#fff;border:none;
+  font-family:var(--fonte-corpo);font-size:.9rem;font-weight:600;
+  cursor:pointer;transition:background .15s,transform .15s,box-shadow .15s;
+  box-shadow:0 4px 16px rgba(30,58,95,.2);
+}
+.btn-ranking-completo:hover{background:var(--azul2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(30,58,95,.25);}
+
+/* ──────── MODAL RANKING COMPLETO ──────── */
+.rank-full-overlay{
+  position:fixed;inset:0;z-index:1002;
+  background:rgba(13,27,46,.75);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;padding:1rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.rank-full-overlay.open{opacity:1;pointer-events:all;}
+.rank-full-modal{
+  background:var(--branco);border-radius:20px;
+  width:100%;max-width:700px;max-height:88vh;
+  display:flex;flex-direction:column;
+  box-shadow:0 32px 80px rgba(13,27,46,.35);
+  transform:translateY(30px) scale(.97);
+  transition:transform .3s cubic-bezier(.34,1.56,.64,1);
+  position:relative;
+}
+.rank-full-overlay.open .rank-full-modal{transform:none;}
+.rank-full-header{
+  background:linear-gradient(135deg,var(--escuro),var(--azul));
+  border-radius:20px 20px 0 0;padding:1.5rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;flex-shrink:0;
+}
+.rank-full-header h3{font-family:var(--fonte-titulo);color:#fff;font-size:1.3rem;}
+.rank-full-header p{color:rgba(255,255,255,.55);font-size:.78rem;margin-top:.2rem;}
+.rank-full-close{
+  background:rgba(255,255,255,.15);border:none;border-radius:50%;
+  width:36px;height:36px;cursor:pointer;font-size:1.1rem;color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .15s;flex-shrink:0;
+}
+.rank-full-close:hover{background:rgba(255,255,255,.3);}
+.rank-full-search{
+  padding:.8rem 1.5rem;border-bottom:1px solid var(--cinza2);flex-shrink:0;
+}
+.rank-full-search input{
+  width:100%;padding:.5rem 1rem;border-radius:50px;
+  border:2px solid var(--cinza2);font-family:var(--fonte-corpo);
+  font-size:.85rem;outline:none;transition:border-color .15s;
+}
+.rank-full-search input:focus{border-color:var(--azul2);}
+.rank-full-list{overflow-y:auto;padding:.5rem 1.5rem 1.5rem;flex:1;}
+.rank-full-row{
+  display:flex;align-items:center;gap:.9rem;
+  padding:.7rem .5rem;border-bottom:1px solid var(--cinza2);
+  cursor:pointer;transition:background .12s;border-radius:8px;
+}
+.rank-full-row:hover{background:var(--cinza1);}
+.rank-full-row:last-child{border-bottom:none;}
+.rfpos{
+  font-family:var(--fonte-mono);font-size:.78rem;color:var(--cinza3);
+  min-width:28px;text-align:right;
+}
+.rfpos.ouro{color:var(--ouro);font-weight:700;}
+.rfpos.prata{color:#94A3B8;font-weight:700;}
+.rfpos.bronze{color:#CD7F32;font-weight:700;}
+.rfnome{flex:1;font-weight:500;font-size:.88rem;}
+.rfbar-wrap{width:100px;height:8px;background:var(--cinza2);border-radius:4px;overflow:hidden;}
+.rfbar{height:100%;border-radius:4px;}
+.rfpct{font-family:var(--fonte-mono);font-size:.85rem;font-weight:600;min-width:54px;text-align:right;}
+.rfcat{font-size:.65rem;font-weight:600;padding:.15rem .5rem;border-radius:50px;white-space:nowrap;}
+@media(max-width:500px){.rfbar-wrap{display:none;}.rfcat{display:none;}}
+tbody tr{cursor:pointer;}
+td.mun-nome{text-decoration:underline;text-decoration-color:var(--cinza2);text-underline-offset:3px;}
+tbody tr:hover td.mun-nome{text-decoration-color:var(--azul2);color:var(--azul2);}
+
+/* ──────── MODAL OVERLAY ──────── */
+.modal-overlay{
+  position:fixed;inset:0;z-index:1000;
+  background:rgba(13,27,46,.7);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;
+  padding:1rem;
+  opacity:0;pointer-events:none;
+  transition:opacity .25s ease;
+}
+.modal-overlay.open{opacity:1;pointer-events:all;}
+
+.modal{
+  background:var(--branco);border-radius:20px;
+  width:100%;max-width:720px;max-height:90vh;overflow-y:auto;
+  box-shadow:0 32px 80px rgba(13,27,46,.35);
+  transform:translateY(30px) scale(.97);
+  transition:transform .3s cubic-bezier(.34,1.56,.64,1);
+  position:relative;
+}
+.modal-overlay.open .modal{transform:none;}
+
+.modal-close{
+  position:absolute;top:1.2rem;right:1.2rem;
+  background:var(--cinza2);border:none;border-radius:50%;
+  width:36px;height:36px;cursor:pointer;
+  font-size:1.2rem;color:var(--cinza4);
+  display:flex;align-items:center;justify-content:center;
+  transition:background .15s,color .15s;z-index:2;
+}
+.modal-close:hover{background:var(--azul);color:#fff;}
+
+/* cabeçalho do modal */
+.modal-header{
+  background:linear-gradient(135deg,var(--escuro) 0%,var(--azul) 100%);
+  border-radius:20px 20px 0 0;padding:2rem 2rem 1.5rem;position:relative;overflow:hidden;
+}
+.modal-header::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 80% at 80% 20%,rgba(8,145,178,.25),transparent);
+}
+.modal-mun-nome{
+  font-family:var(--fonte-titulo);font-size:clamp(1.6rem,4vw,2.2rem);
+  color:#fff;margin-bottom:.5rem;position:relative;
+}
+.modal-badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.3rem .9rem;border-radius:50px;font-size:.75rem;
+  font-weight:600;letter-spacing:.04em;position:relative;
+}
+.modal-badge.alta{background:#DCFCE7;color:var(--verde);}
+.modal-badge.adequada{background:#DBEAFE;color:#2563EB;}
+.modal-badge.moderada{background:#E0E7FF;color:#4F46E5;}
+.modal-badge.critica{background:#FEE2E2;color:var(--vermelho);}
+
+.modal-rank-info{
+  margin-top:.8rem;font-size:.82rem;color:rgba(255,255,255,.55);
+  font-family:var(--fonte-mono);position:relative;
+}
+
+/* corpo do modal */
+.modal-body{padding:1.8rem 2rem;}
+
+/* KPIs do modal */
+.modal-kpis{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.8rem;
+}
+@media(max-width:520px){.modal-kpis{grid-template-columns:repeat(2,1fr);}}
+.mkpi{
+  background:var(--cinza1);border-radius:12px;padding:1rem 1.2rem;
+  border-left:3px solid var(--azul2);
+}
+.mkpi.vm{border-left-color:var(--vermelho);}
+.mkpi.vd{border-left-color:var(--verde);}
+.mkpi.or{border-left-color:var(--laranja);}
+.mkpi.cy{border-left-color:var(--azul3);}
+.mkpi.go{border-left-color:var(--ouro);}
+.mkpi-val{font-family:var(--fonte-titulo);font-size:1.5rem;line-height:1;margin-bottom:.3rem;}
+.mkpi.vm .mkpi-val{color:var(--vermelho);}
+.mkpi.vd .mkpi-val{color:var(--verde);}
+.mkpi.or .mkpi-val{color:var(--laranja);}
+.mkpi.cy .mkpi-val{color:var(--azul3);}
+.mkpi.go .mkpi-val{color:var(--ouro);}
+.mkpi-lbl{font-size:.72rem;color:var(--cinza4);line-height:1.3;}
+
+/* barra de cobertura no modal */
+.modal-cob-section{margin-bottom:1.8rem;}
+.modal-cob-title{font-size:.78rem;font-weight:600;text-transform:uppercase;
+  letter-spacing:.1em;color:var(--cinza4);margin-bottom:1rem;}
+.modal-bar-row{margin-bottom:.8rem;}
+.modal-bar-labels{display:flex;justify-content:space-between;
+  font-size:.78rem;color:var(--cinza4);margin-bottom:.35rem;}
+.modal-bar-track{background:var(--cinza2);border-radius:50px;height:12px;overflow:visible;position:relative;}
+.modal-bar-fill{height:100%;border-radius:50px;width:0;transition:width 1s cubic-bezier(.4,0,.2,1) .2s;overflow:hidden;}
+.modal-bar-meta-mark{
+  position:absolute;top:-4px;bottom:-4px;left:50%;width:3px;
+  background:var(--ouro);border-radius:2px;z-index:2;transform:translateX(-50%);
+}
+.meta-tag{font-size:.65rem;color:var(--ouro);font-family:var(--fonte-mono);font-weight:700;
+  position:absolute;top:-1.4rem;left:50%;transform:translateX(-50%);white-space:nowrap;}
+
+/* variação e ranking */
+.modal-row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.8rem;}
+@media(max-width:520px){.modal-row2{grid-template-columns:1fr;}}
+.modal-box{background:var(--cinza1);border-radius:12px;padding:1.2rem;}
+.modal-box-title{font-size:.72rem;font-weight:600;text-transform:uppercase;
+  letter-spacing:.1em;color:var(--cinza3);margin-bottom:.8rem;}
+.modal-box-val{font-family:var(--fonte-titulo);font-size:1.8rem;line-height:1;}
+.modal-box-sub{font-size:.78rem;color:var(--cinza4);margin-top:.3rem;}
+
+/* rede pública x privada */
+.modal-rede{margin-bottom:1.2rem;}
+.rede-bar{display:flex;height:18px;border-radius:50px;overflow:hidden;gap:2px;}
+.rede-pub{background:linear-gradient(to right,var(--azul2),var(--azul3));}
+.rede-priv{background:linear-gradient(to right,var(--laranja),var(--ouro));}
+.rede-labels{display:flex;justify-content:space-between;margin-top:.5rem;font-size:.75rem;color:var(--cinza4);}
+.rede-labels span{display:flex;align-items:center;gap:.35rem;}
+.rede-dot{width:10px;height:10px;border-radius:50%;display:inline-block;}
+.rede-dot.pub{background:var(--azul2);}
+.rede-dot.priv{background:var(--laranja);}
+
+/* comparativo estadual */
+.modal-comp{
+  background:linear-gradient(135deg,#EFF6FF,#F0FDF4);
+  border-radius:12px;padding:1.2rem;border:1px solid var(--cinza2);
+  display:flex;align-items:center;gap:1.2rem;
+}
+.comp-icon{font-size:2rem;}
+.comp-text{font-size:.85rem;color:var(--cinza4);line-height:1.6;}
+.comp-text strong{color:var(--azul);}
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-badge">📊 Diagnóstico · Mato Grosso do Sul · 2025</div>
+  <h1>Vagas em Creche<br><span>Mato Grosso do Sul</span></h1>
+  <p class="hero-sub">Panorama completo das matrículas em educação infantil (0–3 anos) nos 79 municípios do estado — evolução 2022 a 2025, cobertura e déficit.</p>
+  <div class="hero-stats">
+    <div class="hstat"><div class="hstat-val">66.055</div><div class="hstat-lbl">Matrículas em 2025</div></div>
+    <div class="hstat"><div class="hstat-val">41,4%</div><div class="hstat-lbl">Cobertura estadual</div></div>
+    <div class="hstat"><div class="hstat-val">93.360</div><div class="hstat-lbl">Crianças sem vaga</div></div>
+    <div class="hstat"><div class="hstat-val">79</div><div class="hstat-lbl">Municípios analisados</div></div>
+  </div>
+  <div class="scroll-hint">↓ &nbsp; Explore os dados</div>
+</section>
+
+<!-- ═══ INDICADORES PRINCIPAIS ═══ -->
+<section class="indicadores">
+<div class="container">
+  <div class="section-label">Indicadores Gerais</div>
+  <h2 class="section-title">Números que importam</h2>
+  <p class="section-sub">Dados consolidados do Censo Escolar INEP 2022–2025, cruzados com estimativas populacionais IBGE-Datasus.</p>
+  <div class="cards-grid">
+    <div class="card c-azul"><div class="card-val v-azul">61.239</div><div class="card-lbl">Matrículas em 2022</div><div class="card-fonte">INEP Censo Escolar 2022</div></div>
+    <div class="card c-ciano"><div class="card-val v-ciano">66.055</div><div class="card-lbl">Matrículas em 2025</div><div class="card-fonte">INEP Censo Escolar 2025</div></div>
+    <div class="card c-verde"><div class="card-val v-verde">+4.816</div><div class="card-lbl">Novas vagas criadas (2022→2025)</div><div class="card-fonte">+7,9% de crescimento</div></div>
+    <div class="card c-ouro"><div class="card-val v-ouro">54.656</div><div class="card-lbl">Matrículas na rede pública (2025)</div><div class="card-fonte">Municipal + Estadual</div></div>
+    <div class="card c-laranja"><div class="card-val v-laranja">11.399</div><div class="card-lbl">Matrículas na rede privada (2025)</div><div class="card-fonte">INEP 2025</div></div>
+    <div class="card c-vermelho"><div class="card-val v-vermelho">93.360</div><div class="card-lbl">Crianças 0–3 anos sem vaga</div><div class="card-fonte">Pop.IBGE 2025 − Matrículas</div></div>
+    <div class="card c-azul"><div class="card-val v-azul">14.598</div><div class="card-lbl">Vagas necessárias para atingir meta 50%</div><div class="card-fonte">Déficit real por município</div></div>
+    <div class="card c-ciano"><div class="card-val v-ciano">79.708</div><div class="card-lbl">População-meta (Pop. × 50%)</div><div class="card-fonte">IBGE-Datasus 2025</div></div>
+  </div>
+</div>
+</section>
+
+<!-- ═══ EVOLUÇÃO DA COBERTURA ═══ -->
+<section class="evolucao">
+<div class="container">
+  <div class="section-label">Evolução 2022 → 2025</div>
+  <h2 class="section-title">Progresso na cobertura</h2>
+  <div class="evol-row">
+    <div>
+      <div class="pct-display">
+        <div class="pct-big" style="color:var(--azul3)">36,01%</div>
+        <div class="pct-year">2022</div>
+      </div>
+      <div class="pct-arrow">
+        <div class="arrow-line"></div>
+        <div class="arrow-tip">→</div>
+      </div>
+      <div class="pct-display">
+        <div class="pct-big" style="color:var(--verde)">41,4%</div>
+        <div class="pct-year">2025</div>
+      </div>
+      <br>
+      <span class="pct-gain">▲ +5,4 pontos percentuais</span>
+      <p style="margin-top:1.5rem;color:var(--cinza4);font-size:.92rem;line-height:1.7;max-width:440px;">
+        A taxa de cobertura avançou de <strong>36,01%</strong> em 2022 para <strong>41,4%</strong> em 2025.
+        A meta do <strong>PNE (Lei 13.005/2014)</strong> é de <strong>50%</strong> — faltam ainda <strong>8,6 pontos percentuais</strong>.
+      </p>
+    </div>
+    <div>
+      <div class="meta-bar-wrap">
+        <div class="meta-bar-lbl">
+          <span>Cobertura 2022 — <strong>36,01%</strong></span>
+        </div>
+        <div class="meta-bar-track">
+          <div class="meta-bar-fill" id="bar2022" style="background:linear-gradient(to right,var(--azul2),var(--azul3));"></div>
+          <div class="meta-bar-meta"><div class="meta-bar-meta-lbl">Meta 50%</div></div>
+        </div>
+        <br>
+        <div class="meta-bar-lbl">
+          <span>Cobertura 2025 — <strong>41,4%</strong></span>
+        </div>
+        <div class="meta-bar-track">
+          <div class="meta-bar-fill" id="bar2025"></div>
+          <div class="meta-bar-meta"><div class="meta-bar-meta-lbl">Meta 50%</div></div>
+        </div>
+
+        <br>
+        <div style="background:var(--cinza1);border-radius:var(--r);padding:1.2rem 1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+          <div><div style="font-family:var(--fonte-titulo);font-size:1.5rem;color:var(--azul2)">836</div><div style="font-size:.78rem;color:var(--cinza4)">Média de matrículas por município</div></div>
+          <div><div style="font-family:var(--fonte-titulo);font-size:1.5rem;color:var(--azul3)">366</div><div style="font-size:.78rem;color:var(--cinza4)">Mediana de matrículas por município</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══ CATEGORIAS ═══ -->
+<section class="categorias">
+<div class="container">
+  <div class="section-label">Distribuição por Faixa de Cobertura</div>
+  <h2 class="section-title">Municípios por categoria</h2>
+  <p class="section-sub">Classificação dos 79 municípios conforme a taxa de cobertura de vagas em creche (2025).</p>
+  <div class="cat-grid">
+    <div class="cat-card alta" data-cat="Alta (>=50%)" onclick="abrirCatModal(this)">
+      <div class="cat-n">16</div>
+      <div class="cat-lbl">Alta</div>
+      <div class="cat-faixa">≥ 50% · Meta PNE atingida</div>
+      <div class="cat-desc">Municípios que já alcançaram ou superaram a meta do PNE. Atendem ao menos metade das crianças de 0–3 anos.</div>
+    </div>
+    <div class="cat-card adequada" data-cat="Adequada (40-49%)" onclick="abrirCatModal(this)">
+      <div class="cat-n">30</div>
+      <div class="cat-lbl">Adequada</div>
+      <div class="cat-faixa">40% – 49%</div>
+      <div class="cat-desc">Municípios próximos à meta. Com investimentos pontuais podem atingir os 50% nos próximos anos.</div>
+    </div>
+    <div class="cat-card moderada" data-cat="Moderada (30-39%)" onclick="abrirCatModal(this)">
+      <div class="cat-n">24</div>
+      <div class="cat-lbl">Moderada</div>
+      <div class="cat-faixa">30% – 39%</div>
+      <div class="cat-desc">Municípios com cobertura intermediária. Atendem entre 30% e 39% das crianças e demandam expansão significativa.</div>
+    </div>
+    <div class="cat-card critica" data-cat="Critica (<30%)" onclick="abrirCatModal(this)">
+      <div class="cat-n">9</div>
+      <div class="cat-lbl">Crítica</div>
+      <div class="cat-faixa">< 30%</div>
+      <div class="cat-desc">Municípios com cobertura abaixo de 30%. Mais de 7 em cada 10 crianças não têm acesso à creche.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══ TOP/BOTTOM RANKINGS ═══ -->
+<section class="ranking">
+<div class="container">
+  <div class="section-label">Rankings</div>
+  <h2 class="section-title">Maior e menor cobertura</h2>
+  <div class="rank-grid">
+    <div class="rank-box">
+      <div class="rank-header top">🏆 Top 5 — Maior Cobertura</div>
+      <div id="rank-top"></div>
+    </div>
+    <div class="rank-box">
+      <div class="rank-header bot">⚠ Top 5 — Menor Cobertura</div>
+      <div id="rank-bot"></div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:2rem;">
+    <button class="btn-ranking-completo" onclick="abrirRankingCompleto()">📋 Ver ranking completo dos 79 municípios</button>
+  </div>
+</div>
+</section>
+
+<!-- ═══ DÉFICIT ═══ -->
+<section class="deficit">
+<div class="container">
+  <div class="section-label" style="color:var(--ouro)">Déficit de Vagas</div>
+  <h2 class="section-title">93.360 crianças ainda esperam</h2>
+  <p class="section-sub">Para atingir a meta de 50% de cobertura, são necessárias <strong style="color:var(--ouro)">14.598 vagas</strong> adicionais nos municípios abaixo da meta.</p>
+  <div class="deficit-cards">
+    <div class="dcard" style="cursor:pointer" onclick="abrirDeficitModal('total')"><div class="dcard-val lj">93.360</div><div class="dcard-lbl">Déficit total de vagas<br>(Pop. 0-3 anos – Matrículas 2025)</div></div>
+    <div class="dcard" style="cursor:pointer" onclick="abrirDeficitModal('meta')"><div class="dcard-val az">14.598</div><div class="dcard-lbl">Vagas necessárias para meta 50%<br>(déficit real por município)</div></div>
+    <div class="dcard" style="cursor:pointer" onclick="abrirDeficitModal('pop')"><div class="dcard-val od">79.708</div><div class="dcard-lbl">População-meta<br>(Pop. 0-3 anos × 50%)</div></div>
+    <div class="dcard" style="cursor:pointer" onclick="abrirDeficitModal('abaixo')"><div class="dcard-val vd">63</div><div class="dcard-lbl">Municípios ainda abaixo<br>da meta de 50%</div></div>
+  </div>
+  <div style="background:rgba(255,255,255,.05);border-radius:var(--r);padding:2rem;border:1px solid rgba(255,255,255,.08);">
+    <div class="def-top-title">Top 5 — Maior déficit total de vagas</div>
+    <div id="deficit-top"></div>
+  </div>
+</div>
+</section>
+
+<!-- ═══ RETRAÇÃO ═══ -->
+<section style="background:#FFF7ED;padding:4rem 0;">
+<div class="container">
+  <div class="section-label" style="color:#EA580C">⚠️ Atenção</div>
+  <h2 class="section-title">Municípios com retração de matrículas</h2>
+  <p class="section-sub">19 municípios registraram queda no número de matrículas entre 2022 e 2025. Redução de matrículas em creche pode indicar fechamento de turmas, migração de crianças ou mudanças na oferta.</p>
+  <div id="retracao-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.8rem;margin-top:1.5rem;"></div>
+</div>
+</section>
+
+<!-- ═══ ALERTA ═══ -->
+<section style="background:var(--escuro);padding:4rem 0;">
+<div class="container">
+  <div class="section-label" style="color:#F87171">🚨 Situação Crítica</div>
+  <h2 class="section-title" style="color:#fff">Municípios em alerta máximo</h2>
+
+  <!-- Explicação dos critérios -->
+  <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:1.5rem 2rem;margin-bottom:1.5rem;">
+    <p style="color:rgba(255,255,255,.7);font-size:.9rem;line-height:1.7;margin-bottom:1.2rem;">
+      São os <strong style="color:#F87171">5 municípios</strong> que acumulam <strong style="color:#fff">simultaneamente</strong> as três condições abaixo. Cada critério já é preocupante isoladamente — juntos, indicam que o município está <strong style="color:#FBBF24">perdendo terreno</strong> em vez de avançar rumo à meta.
+    </p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;">
+      <div style="background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.25);border-radius:12px;padding:1rem;text-align:center;">
+        <div style="font-size:1.5rem;margin-bottom:.4rem;">📉</div>
+        <div style="font-size:.8rem;font-weight:700;color:#F87171;margin-bottom:.3rem;">Critério 1</div>
+        <div style="font-size:.78rem;color:rgba(255,255,255,.65);line-height:1.5;">Retração de matrículas entre 2022 e 2025 — o município tinha mais vagas antes do que tem hoje</div>
+      </div>
+      <div style="background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.25);border-radius:12px;padding:1rem;text-align:center;">
+        <div style="font-size:1.5rem;margin-bottom:.4rem;">📊</div>
+        <div style="font-size:.8rem;font-weight:700;color:#FBBF24;margin-bottom:.3rem;">Critério 2</div>
+        <div style="font-size:.78rem;color:rgba(255,255,255,.65);line-height:1.5;">Cobertura abaixo da média estadual de 41,4% — não acompanha sequer o ritmo médio do MS</div>
+      </div>
+      <div style="background:rgba(96,165,250,.1);border:1px solid rgba(96,165,250,.25);border-radius:12px;padding:1rem;text-align:center;">
+        <div style="font-size:1.5rem;margin-bottom:.4rem;">🎯</div>
+        <div style="font-size:.8rem;font-weight:700;color:#60A5FA;margin-bottom:.3rem;">Critério 3</div>
+        <div style="font-size:.78rem;color:rgba(255,255,255,.65);line-height:1.5;">Categoria Crítica ou Moderada — cobertura abaixo de 40%, longe da meta de 50% do PNE</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Item 7: Desaceleração do crescimento -->
+  <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:1.5rem 2rem;margin-bottom:2rem;display:flex;align-items:center;gap:2rem;flex-wrap:wrap;">
+    <div style="flex:1;min-width:200px;">
+      <div style="font-size:.75rem;font-weight:700;letter-spacing:.1em;color:var(--ouro);text-transform:uppercase;margin-bottom:.5rem;">⚡ Sinal de alerta estadual</div>
+      <div style="font-family:var(--fonte-titulo);font-size:1.1rem;color:#fff;line-height:1.5;">O ritmo de crescimento das matrículas está <strong style="color:#F87171">desacelerando</strong> consistentemente</div>
+    </div>
+    <div style="display:flex;gap:1.5rem;flex-wrap:wrap;">
+      <div style="text-align:center;padding:.8rem 1.2rem;background:rgba(255,255,255,.08);border-radius:12px;">
+        <div style="font-family:var(--fonte-titulo);font-size:1.8rem;color:#22C55E">+6,1%</div>
+        <div style="font-size:.72rem;color:rgba(255,255,255,.5)">2022→2023</div>
+        <div style="font-size:.7rem;color:#22C55E">+3.708 mat.</div>
+      </div>
+      <div style="text-align:center;padding:.8rem 1.2rem;background:rgba(255,255,255,.08);border-radius:12px;">
+        <div style="font-family:var(--fonte-titulo);font-size:1.8rem;color:var(--ouro)">+1,0%</div>
+        <div style="font-size:.72rem;color:rgba(255,255,255,.5)">2023→2024</div>
+        <div style="font-size:.7rem;color:var(--ouro)">+660 mat.</div>
+      </div>
+      <div style="text-align:center;padding:.8rem 1.2rem;background:rgba(255,255,255,.08);border-radius:12px;">
+        <div style="font-family:var(--fonte-titulo);font-size:1.8rem;color:#F87171">+0,7%</div>
+        <div style="font-size:.72rem;color:rgba(255,255,255,.5)">2024→2025</div>
+        <div style="font-size:.7rem;color:#F87171">+448 mat.</div>
+      </div>
+    </div>
+    <div style="font-size:.8rem;color:rgba(255,255,255,.45);max-width:220px;line-height:1.6;">No ritmo atual de +448 matrículas/ano, levariam ainda <strong style="color:var(--ouro)">30+ anos</strong> para atingir a meta de 50%.</div>
+  </div>
+
+  <div id="alerta-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.8rem;"></div>
+</div>
+</section>
+
+<!-- ═══ TABELA DE MUNICÍPIOS ═══ -->
+<section class="municipios-sec">
+<div class="container">
+  <div class="section-label">Todos os Municípios</div>
+  <h2 class="section-title">Consulta por município</h2>
+  <p class="section-sub">Filtre por categoria de cobertura ou busque pelo nome do município.</p>
+  <div class="filtros">
+    <button class="filtro-btn ativo" data-cat="todos">Todos (79)</button>
+    <button class="filtro-btn" data-cat="Alta (>=50%)">Alta ≥ 50%</button>
+    <button class="filtro-btn adequada" data-cat="Adequada (40-49%)">Adequada 40–49%</button>
+    <button class="filtro-btn moderada" data-cat="Moderada (30-39%)">Moderada 30–39%</button>
+    <button class="filtro-btn critica" data-cat="Critica (<30%)">Crítica < 30%</button>
+    <div class="busca-wrap">
+      <input class="busca" type="text" id="busca" placeholder="🔍 Buscar município...">
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table id="tabela">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Município</th>
+          <th>Pop. 0-3</th>
+          <th>Mat. 2022</th>
+          <th>Mat. 2025</th>
+          <th>Cobertura 2025</th>
+          <th>Categoria</th>
+          <th>Var. 2022→25</th>
+          <th>Déficit Total</th>
+          <th>Déf. Meta 50%</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+  <div class="tcount" id="tcount"></div>
+</div>
+</section>
+
+<!-- ═══ MODAL MUNICÍPIO ═══ -->
+<div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modal-close" aria-label="Fechar">✕</button>
+    <div class="modal-header">
+      <div class="modal-mun-nome" id="modal-title">—</div>
+      <div id="modal-badge" class="modal-badge"></div>
+      <div class="modal-rank-info" id="modal-rank-info"></div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-kpis" id="modal-kpis"></div>
+      <div class="modal-cob-section">
+        <div class="modal-cob-title">📊 Cobertura vs. Meta de 50%</div>
+        <div class="modal-bar-row">
+          <div class="modal-bar-labels"><span id="lbl22">2022</span><span style="color:var(--cinza3);font-size:.7rem">0% ←──────────── 100% (universalização)</span></div>
+          <div class="modal-bar-track" style="position:relative;margin-top:1.2rem">
+            <div class="modal-bar-fill" id="mbar22" style="background:linear-gradient(to right,var(--azul2),var(--azul3))"></div>
+            <div class="modal-bar-meta-mark"><span class="meta-tag">🎯 50%</span></div>
+          </div>
+        </div>
+        <div class="modal-bar-row" style="margin-top:.6rem">
+          <div class="modal-bar-labels"><span id="lbl25">2025</span></div>
+          <div class="modal-bar-track" style="position:relative;margin-top:1.2rem">
+            <div class="modal-bar-fill" id="mbar25"></div>
+            <div class="modal-bar-meta-mark"><span class="meta-tag">🎯 50%</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-rede">
+        <div class="modal-cob-title">🏫 Matrículas públicas × privadas (2025)</div>
+        <div class="rede-bar" id="rede-bar"></div>
+        <div class="rede-labels" id="rede-labels"></div>
+      </div>
+      <div class="modal-row2">
+        <div class="modal-box">
+          <div class="modal-box-title">📈 Variação 2022→2025</div>
+          <div class="modal-box-val" id="modal-var">—</div>
+          <div class="modal-box-sub" id="modal-var-abs">—</div>
+        </div>
+        <div class="modal-box">
+          <div class="modal-box-title">🎯 Situação da meta</div>
+          <div class="modal-box-val" id="modal-meta-val">—</div>
+          <div class="modal-box-sub" id="modal-meta-sub">—</div>
+        </div>
+      </div>
+      <div class="modal-comp" id="modal-comp"></div>
+
+      <!-- Gráfico Dinâmica Demográfica -->
+      <div style="margin-top:1.5rem;">
+        <div class="modal-cob-title">📉 Dinâmica Demográfica — Evolução Anual (2022–2025)</div>
+        <div id="modal-chart-wrap" style="position:relative;margin-top:.5rem;"></div>
+      </div>
+
+      <!-- Turno Integral / Parcial -->
+      <div style="margin-top:1.5rem;" id="modal-turno-section">
+        <div class="modal-cob-title">🕐 Turno das Matrículas (2025)</div>
+        <div id="modal-turno-wrap"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MODAL DÉFICIT ═══ -->
+<div class="rank-full-overlay" id="def-modal-overlay">
+  <div class="rank-full-modal">
+    <div class="rank-full-header">
+      <div>
+        <h3 id="def-modal-title">—</h3>
+        <p id="def-modal-sub">—</p>
+      </div>
+      <button class="rank-full-close" id="def-modal-close">✕</button>
+    </div>
+    <div class="rank-full-search">
+      <input type="text" id="def-modal-busca" placeholder="🔍 Buscar município...">
+    </div>
+    <div class="rank-full-list" id="def-modal-list"></div>
+  </div>
+</div>
+
+<!-- ═══ MODAL RANKING COMPLETO ═══ -->
+<div class="rank-full-overlay" id="rank-full-overlay">
+  <div class="rank-full-modal">
+    <div class="rank-full-header">
+      <div>
+        <h3>🏅 Ranking Completo</h3>
+        <p>79 municípios ordenados por cobertura em creche (2025)</p>
+      </div>
+      <button class="rank-full-close" id="rank-full-close">✕</button>
+    </div>
+    <div class="rank-full-search">
+      <input type="text" id="rank-full-busca" placeholder="🔍 Buscar município no ranking...">
+    </div>
+    <div class="rank-full-list" id="rank-full-list"></div>
+  </div>
+</div>
+
+<!-- ═══ MODAL CATEGORIA ═══ -->
+<div class="cat-modal-overlay" id="cat-modal-overlay">
+  <div class="cat-modal">
+    <button class="cat-modal-close" id="cat-modal-close">✕</button>
+    <div class="cat-modal-header">
+      <div class="cat-modal-title" id="cat-modal-title">—</div>
+      <div class="cat-modal-sub" id="cat-modal-sub">—</div>
+    </div>
+    <div class="cat-modal-body">
+      <div class="cat-mun-list" id="cat-mun-list"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <strong>Matrículas em Creche — Mato Grosso do Sul (2022–2025)</strong><br>
+  Fontes: INEP – Censo Escolar 2022, 2023, 2024, 2025 | IBGE-Datasus – Estimativas Populacionais 2025 (faixa 0-3 anos)<br>
+  Cobertura = Matrículas ÷ Pop. 0-3 anos × 100 · Déficit total = Pop. − Matrículas · Meta 50% = vagas necessárias nos municípios abaixo da meta
+</footer>
+
+<script>
+const DADOS = [{"nome": "Taquarussu", "pop": 147, "mat22": 95, "mat25": 93, "pub25": 93, "priv25": 0, "cob22": 60.6, "cob25": 63.3, "cat": "Alta (>=50%)", "def": 54, "def50": -20, "metaOK": true, "var": -2.1, "cumpr": 126.5}, {"nome": "Sonora", "pop": 795, "mat22": 349, "mat25": 484, "pub25": 474, "priv25": 10, "cob22": 41.1, "cob25": 60.9, "cat": "Alta (>=50%)", "def": 311, "def50": -86, "metaOK": true, "var": 38.7, "cumpr": 121.8}, {"nome": "Nova Andradina", "pop": 2562, "mat22": 1604, "mat25": 1468, "pub25": 1149, "priv25": 319, "cob22": 58.7, "cob25": 57.3, "cat": "Alta (>=50%)", "def": 1094, "def50": -187, "metaOK": true, "var": -8.5, "cumpr": 114.6}, {"nome": "Naviraí", "pop": 2772, "mat22": 1632, "mat25": 1585, "pub25": 1423, "priv25": 162, "cob22": 55.2, "cob25": 57.2, "cat": "Alta (>=50%)", "def": 1187, "def50": -199, "metaOK": true, "var": -2.9, "cumpr": 114.4}, {"nome": "Jateí", "pop": 183, "mat22": 99, "mat25": 104, "pub25": 104, "priv25": 0, "cob22": 50.7, "cob25": 56.8, "cat": "Alta (>=50%)", "def": 79, "def50": -12, "metaOK": true, "var": 5.1, "cumpr": 113.7}, {"nome": "São Gabriel do Oeste", "pop": 1930, "mat22": 1093, "mat25": 1058, "pub25": 820, "priv25": 238, "cob22": 53.1, "cob25": 54.8, "cat": "Alta (>=50%)", "def": 872, "def50": -93, "metaOK": true, "var": -3.2, "cumpr": 109.6}, {"nome": "Ribas do Rio Pardo", "pop": 1454, "mat22": 590, "mat25": 785, "pub25": 766, "priv25": 19, "cob22": 38.0, "cob25": 54.0, "cat": "Alta (>=50%)", "def": 669, "def50": -58, "metaOK": true, "var": 33.1, "cumpr": 108.0}, {"nome": "Fátima do Sul", "pop": 1023, "mat22": 585, "mat25": 551, "pub25": 508, "priv25": 43, "cob22": 53.6, "cob25": 53.9, "cat": "Alta (>=50%)", "def": 472, "def50": -40, "metaOK": true, "var": -5.8, "cumpr": 107.7}, {"nome": "Mundo Novo", "pop": 1038, "mat22": 451, "mat25": 559, "pub25": 447, "priv25": 112, "cob22": 40.7, "cob25": 53.9, "cat": "Alta (>=50%)", "def": 479, "def50": -40, "metaOK": true, "var": 23.9, "cumpr": 107.7}, {"nome": "Angélica", "pop": 584, "mat22": 299, "mat25": 314, "pub25": 314, "priv25": 0, "cob22": 48.0, "cob25": 53.8, "cat": "Alta (>=50%)", "def": 270, "def50": -22, "metaOK": true, "var": 5.0, "cumpr": 107.5}, {"nome": "Paranaíba", "pop": 1951, "mat22": 1009, "mat25": 1016, "pub25": 831, "priv25": 185, "cob22": 48.5, "cob25": 52.1, "cat": "Alta (>=50%)", "def": 935, "def50": -40, "metaOK": true, "var": 0.7, "cumpr": 104.2}, {"nome": "Batayporã", "pop": 552, "mat22": 258, "mat25": 287, "pub25": 285, "priv25": 2, "cob22": 43.8, "cob25": 52.0, "cat": "Alta (>=50%)", "def": 265, "def50": -11, "metaOK": true, "var": 11.2, "cumpr": 104.0}, {"nome": "Anaurilândia", "pop": 328, "mat22": 158, "mat25": 170, "pub25": 168, "priv25": 2, "cob22": 45.2, "cob25": 51.8, "cat": "Alta (>=50%)", "def": 158, "def50": -6, "metaOK": true, "var": 7.6, "cumpr": 103.7}, {"nome": "Coxim", "pop": 1636, "mat22": 869, "mat25": 841, "pub25": 788, "priv25": 53, "cob22": 49.8, "cob25": 51.4, "cat": "Alta (>=50%)", "def": 795, "def50": -23, "metaOK": true, "var": -3.2, "cumpr": 102.8}, {"nome": "Três Lagoas", "pop": 7789, "mat22": 3321, "mat25": 3984, "pub25": 3622, "priv25": 362, "cob22": 40.0, "cob25": 51.1, "cat": "Alta (>=50%)", "def": 3805, "def50": -90, "metaOK": true, "var": 20.0, "cumpr": 102.3}, {"nome": "Chapadão do Sul", "pop": 2263, "mat22": 1099, "mat25": 1148, "pub25": 1029, "priv25": 119, "cob22": 45.5, "cob25": 50.7, "cat": "Alta (>=50%)", "def": 1115, "def50": -16, "metaOK": true, "var": 4.5, "cumpr": 101.5}, {"nome": "Maracaju", "pop": 2897, "mat22": 1328, "mat25": 1438, "pub25": 1277, "priv25": 161, "cob22": 43.0, "cob25": 49.6, "cat": "Adequada (40-49%)", "def": 1459, "def50": 10, "metaOK": false, "var": 8.3, "cumpr": 99.3}, {"nome": "Cassilândia", "pop": 1009, "mat22": 518, "mat25": 499, "pub25": 412, "priv25": 87, "cob22": 48.1, "cob25": 49.5, "cat": "Adequada (40-49%)", "def": 510, "def50": 6, "metaOK": false, "var": -3.7, "cumpr": 98.9}, {"nome": "Rio Brilhante", "pop": 2578, "mat22": 1250, "mat25": 1267, "pub25": 1229, "priv25": 38, "cob22": 45.5, "cob25": 49.1, "cat": "Adequada (40-49%)", "def": 1311, "def50": 22, "metaOK": false, "var": 1.4, "cumpr": 98.3}, {"nome": "Bela Vista", "pop": 1146, "mat22": 459, "mat25": 551, "pub25": 510, "priv25": 41, "cob22": 37.5, "cob25": 48.1, "cat": "Adequada (40-49%)", "def": 595, "def50": 22, "metaOK": false, "var": 20.0, "cumpr": 96.2}, {"nome": "Bataguassu", "pop": 1287, "mat22": 546, "mat25": 618, "pub25": 410, "priv25": 208, "cob22": 39.8, "cob25": 48.0, "cat": "Adequada (40-49%)", "def": 669, "def50": 26, "metaOK": false, "var": 13.2, "cumpr": 96.0}, {"nome": "Vicentina", "pop": 299, "mat22": 99, "mat25": 143, "pub25": 143, "priv25": 0, "cob22": 31.0, "cob25": 47.8, "cat": "Adequada (40-49%)", "def": 156, "def50": 6, "metaOK": false, "var": 44.4, "cumpr": 95.7}, {"nome": "Antônio João", "pop": 633, "mat22": 307, "mat25": 302, "pub25": 302, "priv25": 0, "cob22": 45.5, "cob25": 47.7, "cat": "Adequada (40-49%)", "def": 331, "def50": 14, "metaOK": false, "var": -1.6, "cumpr": 95.4}, {"nome": "Eldorado", "pop": 631, "mat22": 224, "mat25": 301, "pub25": 285, "priv25": 16, "cob22": 33.3, "cob25": 47.7, "cat": "Adequada (40-49%)", "def": 330, "def50": 14, "metaOK": false, "var": 34.4, "cumpr": 95.4}, {"nome": "Santa Rita do Pardo", "pop": 363, "mat22": 94, "mat25": 171, "pub25": 163, "priv25": 8, "cob22": 24.3, "cob25": 47.1, "cat": "Adequada (40-49%)", "def": 192, "def50": 10, "metaOK": false, "var": 81.9, "cumpr": 94.2}, {"nome": "Novo Horizonte do Sul", "pop": 257, "mat22": 127, "mat25": 119, "pub25": 119, "priv25": 0, "cob22": 46.3, "cob25": 46.3, "cat": "Adequada (40-49%)", "def": 138, "def50": 10, "metaOK": false, "var": -6.3, "cumpr": 92.6}, {"nome": "Iguatemi", "pop": 752, "mat22": 291, "mat25": 348, "pub25": 300, "priv25": 48, "cob22": 36.3, "cob25": 46.3, "cat": "Adequada (40-49%)", "def": 404, "def50": 28, "metaOK": false, "var": 19.6, "cumpr": 92.6}, {"nome": "Terenos", "pop": 864, "mat22": 319, "mat25": 399, "pub25": 399, "priv25": 0, "cob22": 34.6, "cob25": 46.2, "cat": "Adequada (40-49%)", "def": 465, "def50": 33, "metaOK": false, "var": 25.1, "cumpr": 92.4}, {"nome": "Nova Alvorada do Sul", "pop": 1550, "mat22": 748, "mat25": 706, "pub25": 693, "priv25": 13, "cob22": 45.2, "cob25": 45.5, "cat": "Adequada (40-49%)", "def": 844, "def50": 69, "metaOK": false, "var": -5.6, "cumpr": 91.1}, {"nome": "Costa Rica", "pop": 1898, "mat22": 965, "mat25": 864, "pub25": 836, "priv25": 28, "cob22": 47.7, "cob25": 45.5, "cat": "Adequada (40-49%)", "def": 1034, "def50": 85, "metaOK": false, "var": -10.5, "cumpr": 91.0}, {"nome": "Douradina", "pop": 296, "mat22": 150, "mat25": 133, "pub25": 133, "priv25": 0, "cob22": 47.5, "cob25": 44.9, "cat": "Adequada (40-49%)", "def": 163, "def50": 15, "metaOK": false, "var": -11.3, "cumpr": 89.9}, {"nome": "Brasilândia", "pop": 619, "mat22": 235, "mat25": 278, "pub25": 278, "priv25": 0, "cob22": 35.6, "cob25": 44.9, "cat": "Adequada (40-49%)", "def": 341, "def50": 32, "metaOK": false, "var": 18.3, "cumpr": 89.8}, {"nome": "Rio Negro", "pop": 226, "mat22": 96, "mat25": 101, "pub25": 101, "priv25": 0, "cob22": 39.8, "cob25": 44.7, "cat": "Adequada (40-49%)", "def": 125, "def50": 12, "metaOK": false, "var": 5.2, "cumpr": 89.4}, {"nome": "Deodápolis", "pop": 748, "mat22": 146, "mat25": 334, "pub25": 313, "priv25": 21, "cob22": 18.3, "cob25": 44.6, "cat": "Adequada (40-49%)", "def": 414, "def50": 40, "metaOK": false, "var": 128.8, "cumpr": 89.3}, {"nome": "Rio Verde de Mato Grosso", "pop": 1067, "mat22": 469, "mat25": 473, "pub25": 324, "priv25": 149, "cob22": 41.2, "cob25": 44.3, "cat": "Adequada (40-49%)", "def": 594, "def50": 60, "metaOK": false, "var": 0.9, "cumpr": 88.7}, {"nome": "Amambai", "pop": 2468, "mat22": 979, "mat25": 1090, "pub25": 1039, "priv25": 51, "cob22": 37.2, "cob25": 44.2, "cat": "Adequada (40-49%)", "def": 1378, "def50": 144, "metaOK": false, "var": 11.3, "cumpr": 88.3}, {"nome": "Água Clara", "pop": 1186, "mat22": 421, "mat25": 507, "pub25": 461, "priv25": 46, "cob22": 33.3, "cob25": 42.8, "cat": "Adequada (40-49%)", "def": 679, "def50": 86, "metaOK": false, "var": 20.4, "cumpr": 85.5}, {"nome": "Glória de Dourados", "pop": 481, "mat22": 205, "mat25": 205, "pub25": 203, "priv25": 2, "cob22": 40.0, "cob25": 42.6, "cat": "Adequada (40-49%)", "def": 276, "def50": 36, "metaOK": false, "var": 0.0, "cumpr": 85.2}, {"nome": "Coronel Sapucaia", "pop": 1138, "mat22": 471, "mat25": 481, "pub25": 478, "priv25": 3, "cob22": 38.8, "cob25": 42.3, "cat": "Adequada (40-49%)", "def": 657, "def50": 88, "metaOK": false, "var": 2.1, "cumpr": 84.5}, {"nome": "Porto Murtinho", "pop": 803, "mat22": 270, "mat25": 338, "pub25": 332, "priv25": 6, "cob22": 31.5, "cob25": 42.1, "cat": "Adequada (40-49%)", "def": 465, "def50": 64, "metaOK": false, "var": 25.2, "cumpr": 84.2}, {"nome": "Ivinhema", "pop": 1605, "mat22": 700, "mat25": 670, "pub25": 565, "priv25": 105, "cob22": 40.9, "cob25": 41.7, "cat": "Adequada (40-49%)", "def": 935, "def50": 132, "metaOK": false, "var": -4.3, "cumpr": 83.5}, {"nome": "Anastácio", "pop": 1305, "mat22": 624, "mat25": 543, "pub25": 539, "priv25": 4, "cob22": 44.8, "cob25": 41.6, "cat": "Adequada (40-49%)", "def": 762, "def50": 110, "metaOK": false, "var": -13.0, "cumpr": 83.2}, {"nome": "Itaquiraí", "pop": 1168, "mat22": 403, "mat25": 483, "pub25": 336, "priv25": 147, "cob22": 32.3, "cob25": 41.4, "cat": "Adequada (40-49%)", "def": 685, "def50": 101, "metaOK": false, "var": 19.9, "cumpr": 82.7}, {"nome": "Inocência", "pop": 478, "mat22": 149, "mat25": 196, "pub25": 196, "priv25": 0, "cob22": 29.2, "cob25": 41.0, "cat": "Adequada (40-49%)", "def": 282, "def50": 43, "metaOK": false, "var": 31.5, "cumpr": 82.0}, {"nome": "Camapuã", "pop": 634, "mat22": 210, "mat25": 254, "pub25": 189, "priv25": 65, "cob22": 31.1, "cob25": 40.1, "cat": "Adequada (40-49%)", "def": 380, "def50": 63, "metaOK": false, "var": 21.0, "cumpr": 80.1}, {"nome": "Jardim", "pop": 1294, "mat22": 495, "mat25": 518, "pub25": 447, "priv25": 71, "cob22": 35.9, "cob25": 40.0, "cat": "Adequada (40-49%)", "def": 776, "def50": 129, "metaOK": false, "var": 4.6, "cumpr": 80.1}, {"nome": "Dourados", "pop": 14912, "mat22": 5665, "mat25": 5938, "pub25": 3779, "priv25": 2159, "cob22": 35.6, "cob25": 39.8, "cat": "Moderada (30-39%)", "def": 8974, "def50": 1518, "metaOK": false, "var": 4.8, "cumpr": 79.6}, {"nome": "Campo Grande", "pop": 47971, "mat22": 17970, "mat25": 18930, "pub25": 13621, "priv25": 5309, "cob22": 35.1, "cob25": 39.5, "cat": "Moderada (30-39%)", "def": 29041, "def50": 5056, "metaOK": false, "var": 5.3, "cumpr": 78.9}, {"nome": "Aparecida do Taboado", "pop": 1707, "mat22": 483, "mat25": 658, "pub25": 627, "priv25": 31, "cob22": 26.5, "cob25": 38.5, "cat": "Moderada (30-39%)", "def": 1049, "def50": 196, "metaOK": false, "var": 36.2, "cumpr": 77.1}, {"nome": "Juti", "pop": 436, "mat22": 168, "mat25": 168, "pub25": 168, "priv25": 0, "cob22": 36.1, "cob25": 38.5, "cat": "Moderada (30-39%)", "def": 268, "def50": 50, "metaOK": false, "var": 0.0, "cumpr": 77.1}, {"nome": "Pedro Gomes", "pop": 343, "mat22": 119, "mat25": 128, "pub25": 128, "priv25": 0, "cob22": 32.5, "cob25": 37.3, "cat": "Moderada (30-39%)", "def": 215, "def50": 44, "metaOK": false, "var": 7.6, "cumpr": 74.6}, {"nome": "Japorã", "pop": 649, "mat22": 186, "mat25": 241, "pub25": 241, "priv25": 0, "cob22": 26.9, "cob25": 37.1, "cat": "Moderada (30-39%)", "def": 408, "def50": 84, "metaOK": false, "var": 29.6, "cumpr": 74.3}, {"nome": "Caracol", "pop": 256, "mat22": 78, "mat25": 95, "pub25": 95, "priv25": 0, "cob22": 28.6, "cob25": 37.1, "cat": "Moderada (30-39%)", "def": 161, "def50": 33, "metaOK": false, "var": 21.8, "cumpr": 74.2}, {"nome": "Ponta Porã", "pop": 6102, "mat22": 1644, "mat25": 2256, "pub25": 1865, "priv25": 391, "cob22": 25.3, "cob25": 37.0, "cat": "Moderada (30-39%)", "def": 3846, "def50": 795, "metaOK": false, "var": 37.2, "cumpr": 73.9}, {"nome": "Bodoquena", "pop": 532, "mat22": 186, "mat25": 196, "pub25": 196, "priv25": 0, "cob22": 32.8, "cob25": 36.8, "cat": "Moderada (30-39%)", "def": 336, "def50": 70, "metaOK": false, "var": 5.4, "cumpr": 73.7}, {"nome": "Bonito", "pop": 1446, "mat22": 394, "mat25": 527, "pub25": 473, "priv25": 54, "cob22": 25.5, "cob25": 36.5, "cat": "Moderada (30-39%)", "def": 919, "def50": 196, "metaOK": false, "var": 33.8, "cumpr": 72.9}, {"nome": "Rochedo", "pop": 318, "mat22": 110, "mat25": 113, "pub25": 113, "priv25": 0, "cob22": 32.4, "cob25": 35.5, "cat": "Moderada (30-39%)", "def": 205, "def50": 46, "metaOK": false, "var": 2.7, "cumpr": 71.1}, {"nome": "Sidrolândia", "pop": 2902, "mat22": 1095, "mat25": 1030, "pub25": 956, "priv25": 74, "cob22": 35.4, "cob25": 35.5, "cat": "Moderada (30-39%)", "def": 1872, "def50": 421, "metaOK": false, "var": -5.9, "cumpr": 71.0}, {"nome": "Bandeirantes", "pop": 484, "mat22": 168, "mat25": 171, "pub25": 171, "priv25": 0, "cob22": 32.5, "cob25": 35.3, "cat": "Moderada (30-39%)", "def": 313, "def50": 71, "metaOK": false, "var": 1.8, "cumpr": 70.7}, {"nome": "Figueirão", "pop": 193, "mat22": 65, "mat25": 68, "pub25": 68, "priv25": 0, "cob22": 31.6, "cob25": 35.2, "cat": "Moderada (30-39%)", "def": 125, "def50": 28, "metaOK": false, "var": 4.6, "cumpr": 70.5}, {"nome": "Selvíria", "pop": 422, "mat22": 108, "mat25": 143, "pub25": 143, "priv25": 0, "cob22": 24.0, "cob25": 33.9, "cat": "Moderada (30-39%)", "def": 279, "def50": 68, "metaOK": false, "var": 32.4, "cumpr": 67.8}, {"nome": "Ladário", "pop": 1552, "mat22": 543, "mat25": 524, "pub25": 515, "priv25": 9, "cob22": 32.8, "cob25": 33.8, "cat": "Moderada (30-39%)", "def": 1028, "def50": 252, "metaOK": false, "var": -3.5, "cumpr": 67.5}, {"nome": "Aquidauana", "pop": 2661, "mat22": 866, "mat25": 893, "pub25": 826, "priv25": 67, "cob22": 30.5, "cob25": 33.6, "cat": "Moderada (30-39%)", "def": 1768, "def50": 438, "metaOK": false, "var": 3.1, "cumpr": 67.1}, {"nome": "Nioaque", "pop": 722, "mat22": 236, "mat25": 234, "pub25": 217, "priv25": 17, "cob22": 30.6, "cob25": 32.4, "cat": "Moderada (30-39%)", "def": 488, "def50": 127, "metaOK": false, "var": -0.8, "cumpr": 64.8}, {"nome": "Alcinópolis", "pop": 237, "mat22": 92, "mat25": 76, "pub25": 76, "priv25": 0, "cob22": 36.4, "cob25": 32.1, "cat": "Moderada (30-39%)", "def": 161, "def50": 42, "metaOK": false, "var": -17.4, "cumpr": 64.1}, {"nome": "Itaporã", "pop": 1510, "mat22": 404, "mat25": 482, "pub25": 435, "priv25": 47, "cob22": 25.1, "cob25": 31.9, "cat": "Moderada (30-39%)", "def": 1028, "def50": 273, "metaOK": false, "var": 19.3, "cumpr": 63.8}, {"nome": "Corumbá", "pop": 5757, "mat22": 1574, "mat25": 1833, "pub25": 1635, "priv25": 198, "cob22": 25.6, "cob25": 31.8, "cat": "Moderada (30-39%)", "def": 3924, "def50": 1046, "metaOK": false, "var": 16.5, "cumpr": 63.7}, {"nome": "Sete Quedas", "pop": 633, "mat22": 183, "mat25": 201, "pub25": 190, "priv25": 11, "cob22": 27.1, "cob25": 31.8, "cat": "Moderada (30-39%)", "def": 432, "def50": 116, "metaOK": false, "var": 9.8, "cumpr": 63.5}, {"nome": "Paranhos", "pop": 1176, "mat22": 344, "mat25": 366, "pub25": 366, "priv25": 0, "cob22": 27.4, "cob25": 31.1, "cat": "Moderada (30-39%)", "def": 810, "def50": 222, "metaOK": false, "var": 6.4, "cumpr": 62.2}, {"nome": "Guia Lopes da Laguna", "pop": 502, "mat22": 114, "mat25": 154, "pub25": 149, "priv25": 5, "cob22": 21.3, "cob25": 30.7, "cat": "Moderada (30-39%)", "def": 348, "def50": 97, "metaOK": false, "var": 35.1, "cumpr": 61.4}, {"nome": "Dois Irmãos do Buriti", "pop": 678, "mat22": 178, "mat25": 200, "pub25": 200, "priv25": 0, "cob22": 24.6, "cob25": 29.5, "cat": "Critica (<30%)", "def": 478, "def50": 139, "metaOK": false, "var": 12.4, "cumpr": 59.0}, {"nome": "Caarapó", "pop": 1997, "mat22": 516, "mat25": 579, "pub25": 527, "priv25": 52, "cob22": 24.2, "cob25": 29.0, "cat": "Critica (<30%)", "def": 1418, "def50": 420, "metaOK": false, "var": 12.2, "cumpr": 58.0}, {"nome": "Laguna Carapã", "pop": 443, "mat22": 127, "mat25": 127, "pub25": 127, "priv25": 0, "cob22": 26.9, "cob25": 28.7, "cat": "Critica (<30%)", "def": 316, "def50": 94, "metaOK": false, "var": 0.0, "cumpr": 57.3}, {"nome": "Paraíso das Águas", "pop": 367, "mat22": 104, "mat25": 104, "pub25": 104, "priv25": 0, "cob22": 26.6, "cob25": 28.3, "cat": "Critica (<30%)", "def": 263, "def50": 80, "metaOK": false, "var": 0.0, "cumpr": 56.7}, {"nome": "Jaraguari", "pop": 337, "mat22": 66, "mat25": 90, "pub25": 90, "priv25": 0, "cob22": 18.4, "cob25": 26.7, "cat": "Critica (<30%)", "def": 247, "def50": 78, "metaOK": false, "var": 36.4, "cumpr": 53.4}, {"nome": "Aral Moreira", "pop": 777, "mat22": 212, "mat25": 186, "pub25": 186, "priv25": 0, "cob22": 25.6, "cob25": 23.9, "cat": "Critica (<30%)", "def": 591, "def50": 202, "metaOK": false, "var": -12.3, "cumpr": 47.9}, {"nome": "Miranda", "pop": 1660, "mat22": 285, "mat25": 378, "pub25": 347, "priv25": 31, "cob22": 16.1, "cob25": 22.8, "cat": "Critica (<30%)", "def": 1282, "def50": 452, "metaOK": false, "var": 32.6, "cumpr": 45.5}, {"nome": "Tacuru", "pop": 846, "mat22": 147, "mat25": 160, "pub25": 160, "priv25": 0, "cob22": 16.3, "cob25": 18.9, "cat": "Critica (<30%)", "def": 686, "def50": 263, "metaOK": false, "var": 8.8, "cumpr": 37.8}, {"nome": "Corguinho", "pop": 200, "mat22": 0, "mat25": 29, "pub25": 29, "priv25": 0, "cob22": 0.0, "cob25": 14.5, "cat": "Critica (<30%)", "def": 171, "def50": 71, "metaOK": false, "var": null, "cumpr": 29.0}];
+
+const EXTRA = {
+  "Água Clara":{mat23:510,mat24:486,int25:256,parc25:251},
+  "Alcinópolis":{mat23:90,mat24:89,int25:13,parc25:63},
+  "Amambai":{mat23:1054,mat24:1135,int25:242,parc25:848},
+  "Anastácio":{mat23:610,mat24:579,int25:402,parc25:141},
+  "Anaurilândia":{mat23:173,mat24:165,int25:50,parc25:120},
+  "Angélica":{mat23:294,mat24:296,int25:246,parc25:68},
+  "Antônio João":{mat23:342,mat24:320,int25:302,parc25:0},
+  "Aparecida do Taboado":{mat23:514,mat24:558,int25:550,parc25:108},
+  "Aquidauana":{mat23:838,mat24:917,int25:669,parc25:224},
+  "Aral Moreira":{mat23:165,mat24:173,int25:21,parc25:165},
+  "Bandeirantes":{mat23:146,mat24:154,int25:29,parc25:142},
+  "Bataguassu":{mat23:660,mat24:643,int25:572,parc25:46},
+  "Batayporã":{mat23:301,mat24:312,int25:119,parc25:168},
+  "Bela Vista":{mat23:549,mat24:564,int25:421,parc25:130},
+  "Bodoquena":{mat23:207,mat24:184,int25:196,parc25:0},
+  "Bonito":{mat23:502,mat24:540,int25:453,parc25:74},
+  "Brasilândia":{mat23:250,mat24:250,int25:138,parc25:140},
+  "Caarapó":{mat23:578,mat24:576,int25:342,parc25:237},
+  "Camapuã":{mat23:218,mat24:216,int25:249,parc25:5},
+  "Campo Grande":{mat23:18303,mat24:18504,int25:16190,parc25:2740},
+  "Caracol":{mat23:82,mat24:87,int25:67,parc25:28},
+  "Cassilândia":{mat23:567,mat24:547,int25:412,parc25:87},
+  "Chapadão do Sul":{mat23:1093,mat24:1259,int25:537,parc25:611},
+  "Corguinho":{mat23:0,mat24:0,int25:0,parc25:29},
+  "Coronel Sapucaia":{mat23:467,mat24:514,int25:122,parc25:359},
+  "Corumbá":{mat23:1675,mat24:1721,int25:1058,parc25:775},
+  "Costa Rica":{mat23:877,mat24:911,int25:836,parc25:28},
+  "Coxim":{mat23:897,mat24:856,int25:788,parc25:53},
+  "Deodápolis":{mat23:203,mat24:275,int25:179,parc25:155},
+  "Dois Irmãos do Buriti":{mat23:177,mat24:209,int25:200,parc25:0},
+  "Douradina":{mat23:129,mat24:132,int25:59,parc25:74},
+  "Dourados":{mat23:6494,mat24:6216,int25:121,parc25:5817},
+  "Eldorado":{mat23:252,mat24:297,int25:219,parc25:82},
+  "Fátima do Sul":{mat23:599,mat24:535,int25:61,parc25:490},
+  "Figueirão":{mat23:65,mat24:80,int25:0,parc25:68},
+  "Glória de Dourados":{mat23:205,mat24:215,int25:203,parc25:2},
+  "Guia Lopes da Laguna":{mat23:142,mat24:150,int25:149,parc25:5},
+  "Iguatemi":{mat23:300,mat24:317,int25:202,parc25:146},
+  "Inocência":{mat23:177,mat24:167,int25:196,parc25:0},
+  "Itaporã":{mat23:438,mat24:455,int25:435,parc25:47},
+  "Itaquiraí":{mat23:424,mat24:471,int25:397,parc25:86},
+  "Ivinhema":{mat23:681,mat24:661,int25:333,parc25:337},
+  "Japorã":{mat23:246,mat24:223,int25:99,parc25:142},
+  "Jaraguari":{mat23:83,mat24:94,int25:0,parc25:90},
+  "Jardim":{mat23:534,mat24:522,int25:479,parc25:39},
+  "Jateí":{mat23:96,mat24:108,int25:104,parc25:0},
+  "Juti":{mat23:174,mat24:176,int25:18,parc25:150},
+  "Ladário":{mat23:625,mat24:554,int25:487,parc25:37},
+  "Laguna Carapã":{mat23:138,mat24:156,int25:34,parc25:93},
+  "Maracaju":{mat23:1504,mat24:1488,int25:428,parc25:1010},
+  "Miranda":{mat23:311,mat24:356,int25:347,parc25:31},
+  "Mundo Novo":{mat23:578,mat24:552,int25:415,parc25:144},
+  "Naviraí":{mat23:1658,mat24:1641,int25:615,parc25:970},
+  "Nioaque":{mat23:267,mat24:246,int25:200,parc25:34},
+  "Nova Alvorada do Sul":{mat23:693,mat24:695,int25:291,parc25:415},
+  "Nova Andradina":{mat23:1574,mat24:1530,int25:1314,parc25:154},
+  "Novo Horizonte do Sul":{mat23:148,mat24:145,int25:84,parc25:35},
+  "Paraíso das Águas":{mat23:110,mat24:103,int25:104,parc25:0},
+  "Paranaíba":{mat23:1019,mat24:1021,int25:945,parc25:71},
+  "Paranhos":{mat23:366,mat24:369,int25:69,parc25:297},
+  "Pedro Gomes":{mat23:130,mat24:122,int25:126,parc25:2},
+  "Ponta Porã":{mat23:1847,mat24:2126,int25:186,parc25:2070},
+  "Porto Murtinho":{mat23:311,mat24:296,int25:332,parc25:6},
+  "Ribas do Rio Pardo":{mat23:646,mat24:633,int25:766,parc25:19},
+  "Rio Brilhante":{mat23:1249,mat24:1238,int25:1229,parc25:38},
+  "Rio Negro":{mat23:118,mat24:89,int25:44,parc25:57},
+  "Rio Verde de Mato Grosso":{mat23:481,mat24:485,int25:438,parc25:35},
+  "Rochedo":{mat23:109,mat24:143,int25:0,parc25:113},
+  "Santa Rita do Pardo":{mat23:114,mat24:127,int25:127,parc25:44},
+  "São Gabriel do Oeste":{mat23:1192,mat24:1146,int25:364,parc25:694},
+  "Selvíria":{mat23:111,mat24:128,int25:121,parc25:22},
+  "Sete Quedas":{mat23:225,mat24:198,int25:84,parc25:117},
+  "Sidrolândia":{mat23:1164,mat24:1154,int25:956,parc25:74},
+  "Sonora":{mat23:461,mat24:456,int25:437,parc25:47},
+  "Tacuru":{mat23:145,mat24:146,int25:null,parc25:null},
+  "Taquarussu":{mat23:78,mat24:83,int25:93,parc25:0},
+  "Terenos":{mat23:342,mat24:370,int25:399,parc25:0},
+  "Três Lagoas":{mat23:3737,mat24:3821,int25:2410,parc25:1574},
+  "Vicentina":{mat23:115,mat24:131,int25:131,parc25:12},
+};
+// 79 municipalities
+// Merge EXTRA into DADOS
+DADOS.forEach(m => {
+  const e = EXTRA[m.nome];
+  if(e) { m.mat23=e.mat23; m.mat24=e.mat24; m.int25=e.int25; m.parc25=e.parc25; }
+});
+
+
+// ── Formatar número com ponto (padrão BR)
+const fmt = v => v == null ? '—' : v.toLocaleString('pt-BR');
+const fmtPct = v => v == null ? '—' : v.toFixed(1).replace('.',',') + '%';
+
+// ── Cor por categoria
+const catColor = {
+  'Alta (>=50%)':'verde','Adequada (40-49%)':'adequada',
+  'Moderada (30-39%)':'moderada','Critica (<30%)':'critica'
+};
+const catLabel = {
+  'Alta (>=50%)':'Alta','Adequada (40-49%)':'Adequada',
+  'Moderada (30-39%)':'Moderada','Critica (<30%)':'Crítica'
+};
+const catBarColor = {
+  'Alta (>=50%)':'#22C55E','Adequada (40-49%)':'#3B82F6',
+  'Moderada (30-39%)':'#6366F1','Critica (<30%)':'#EF4444'
+};
+
+// ── Animar cards com IntersectionObserver
+const observer = new IntersectionObserver(entries => {
+  entries.forEach((e,i) => {
+    if(e.isIntersecting){
+      setTimeout(()=>e.target.classList.add('visible'), i*80);
+      observer.unobserve(e.target);
+    }
+  });
+},{threshold:.1});
+document.querySelectorAll('.card').forEach(c=>observer.observe(c));
+
+// ── Barras de cobertura
+const barObs = new IntersectionObserver(entries=>{
+  if(entries[0].isIntersecting){
+    document.getElementById('bar2022').style.width='36.01%';
+    document.getElementById('bar2025').style.width='41.4%';
+    barObs.disconnect();
+  }
+},{threshold:.3});
+barObs.observe(document.querySelector('.meta-bar-wrap'));
+
+// ── Rankings top/bot 5
+const sorted_cob = [...DADOS].sort((a,b)=>b.cob25-a.cob25);
+const top5 = sorted_cob.slice(0,5);
+const bot5 = sorted_cob.slice(-5).reverse();
+const max_cob = sorted_cob[0].cob25;
+
+function rankRow(mun, pos, type){
+  const barW = Math.round((mun.cob25/max_cob)*100);
+  return `<div class="rank-row">
+    <span class="rank-pos">${pos}</span>
+    <span class="rank-nome">${mun.nome}</span>
+    <div class="rank-bar-wrap"><div class="rank-bar ${type}" style="width:${barW}%"></div></div>
+    <span class="rank-pct ${type}">${fmtPct(mun.cob25)}</span>
+  </div>`;
+}
+document.getElementById('rank-top').innerHTML = top5.map((m,i)=>rankRow(m,i+1,'verde')).join('');
+document.getElementById('rank-bot').innerHTML = bot5.map((m,i)=>rankRow(m,i+1,'vermelho')).join('');
+
+// ── Déficit top 5
+const top5_def = [...DADOS].sort((a,b)=>b.def-a.def).slice(0,5);
+document.getElementById('deficit-top').innerHTML = top5_def.map((m,i)=>`
+  <div class="def-row">
+    <span class="def-rank">${i+1}</span>
+    <span class="def-nome">${m.nome}</span>
+    <span class="def-val">${fmt(m.def)} vagas</span>
+  </div>`).join('');
+
+// ── Tabela de municípios
+let filtroAtivo = 'todos';
+let buscaAtiva  = '';
+
+function renderTabela(){
+  const tbody = document.getElementById('tbody');
+  let lista = [...DADOS].sort((a,b)=>b.cob25-a.cob25);
+  if(filtroAtivo !== 'todos') lista = lista.filter(m=>m.cat===filtroAtivo);
+  if(buscaAtiva) lista = lista.filter(m=>m.nome.toLowerCase().includes(buscaAtiva));
+  const maxDef = Math.max(...lista.map(m=>m.def));
+
+  tbody.innerHTML = lista.map((m,i)=>{
+    const barW = Math.min(100,Math.round((m.cob25/max_cob)*90));
+    const barC = catBarColor[m.cat]||'#94A3B8';
+    const varHtml = m.var==null
+      ? `<span class="var-neu">+${fmt(m.mat25)} nov.</span>`
+      : m.var>0
+        ? `<span class="var-pos">+${m.var.toFixed(1).replace('.',',')}%</span>`
+        : m.var<0
+          ? `<span class="var-neg">${m.var.toFixed(1).replace('.',',')}%</span>`
+          : `<span class="var-neu">0,0%</span>`;
+    const def50Html = m.metaOK
+      ? `<span style="color:var(--verde);font-family:var(--fonte-mono);font-size:.8rem">✓ meta</span>`
+      : `<span class="def-num">+${fmt(m.def50)}</span>`;
+    return `<tr>
+      <td class="num" style="color:var(--cinza3)">${i+1}</td>
+      <td class="mun-nome">${m.nome}</td>
+      <td class="num">${fmt(m.pop)}</td>
+      <td class="num">${fmt(m.mat22)}</td>
+      <td class="num">${fmt(m.mat25)}</td>
+      <td><div class="bar-cell">
+        <div class="bar-mini" style="width:${barW}px;background:${barC}"></div>
+        <span class="pct-text" style="color:${barC}">${fmtPct(m.cob25)}</span>
+      </div></td>
+      <td><span class="badge-cat badge-${catColor[m.cat]||'adequada'}">${catLabel[m.cat]||m.cat}</span></td>
+      <td>${varHtml}</td>
+      <td class="def-num">${fmt(m.def)}</td>
+      <td>${def50Html}</td>
+    </tr>`;
+  }).join('');
+
+  document.getElementById('tcount').textContent =
+    `Exibindo ${lista.length} de 79 municípios`;
+}
+
+// Filtro
+document.querySelectorAll('.filtro-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filtro-btn').forEach(b=>{
+      b.classList.remove('ativo','alta','adequada','moderada','critica');
+    });
+    filtroAtivo = btn.dataset.cat;
+    const catClass = {
+      'Alta (>=50%)':'alta','Adequada (40-49%)':'adequada',
+      'Moderada (30-39%)':'moderada','Critica (<30%)':'critica'
+    }[filtroAtivo];
+    btn.classList.add('ativo');
+    if(catClass) btn.classList.add(catClass);
+    renderTabela();
+  });
+});
+
+// Busca
+document.getElementById('busca').addEventListener('input',e=>{
+  buscaAtiva = e.target.value.toLowerCase().trim();
+  renderTabela();
+});
+
+renderTabela();
+
+// ── Ranking global para o modal
+const rankingGlobal = [...DADOS].sort((a,b)=>b.cob25-a.cob25);
+
+// ── Abre modal ao clicar na linha
+document.getElementById('tbody').addEventListener('click', e => {
+  const tr = e.target.closest('tr');
+  if(!tr) return;
+  const nome = tr.querySelector('.mun-nome').textContent.trim();
+  const m = DADOS.find(d=>d.nome===nome);
+  if(!m) return;
+  abrirModal(m);
+});
+
+function abrirModal(m){
+  const overlay = document.getElementById('modal-overlay');
+
+  // título e badge
+  document.getElementById('modal-title').textContent = m.nome;
+  const catClass = catColor[m.cat] || 'adequada';
+  const catLbl = catLabel[m.cat] || m.cat;
+  const badge = document.getElementById('modal-badge');
+  badge.className = 'modal-badge ' + catClass;
+  badge.textContent = catLbl;
+
+  // posição no ranking
+  const pos = rankingGlobal.findIndex(d=>d.nome===m.nome)+1;
+  const rankInfo = document.getElementById('modal-rank-info');
+  rankInfo.textContent = `${pos}º lugar em cobertura · ${m.pop.toLocaleString('pt-BR')} crianças (0–3 anos)`;
+
+  // KPIs
+  document.getElementById('modal-kpis').innerHTML = `
+    <div class="mkpi cy"><div class="mkpi-val">${fmtPct(m.cob25)}</div><div class="mkpi-lbl">Cobertura 2025</div></div>
+    <div class="mkpi vd"><div class="mkpi-val">${fmt(m.mat25)}</div><div class="mkpi-lbl">Matrículas 2025</div></div>
+    <div class="mkpi vm"><div class="mkpi-val">${fmt(m.def)}</div><div class="mkpi-lbl">Crianças sem vaga</div></div>
+    <div class="mkpi or"><div class="mkpi-val">${fmt(m.pub25)}</div><div class="mkpi-lbl">Matrículas públicas</div></div>
+    <div class="mkpi go"><div class="mkpi-val">${fmt(m.priv25)}</div><div class="mkpi-lbl">Matrículas privadas</div></div>
+    <div class="mkpi"><div class="mkpi-val" style="color:var(--azul2)">${fmt(m.pop)}</div><div class="mkpi-lbl">População 0–3 anos</div></div>
+  `;
+
+  // barras de cobertura
+  document.getElementById('lbl22').textContent = `2022 — ${fmtPct(m.cob22)}`;
+  document.getElementById('lbl25').textContent = `2025 — ${fmtPct(m.cob25)}`;
+  const bar25Color = m.cob25>=50
+    ? 'linear-gradient(to right,var(--verde),var(--verde2))'
+    : m.cob25>=40
+      ? 'linear-gradient(to right,#2563EB,var(--azul3))'
+      : m.cob25>=30
+        ? 'linear-gradient(to right,#4F46E5,#818CF8)'
+        : 'linear-gradient(to right,var(--vermelho),#F87171)';
+  const b22 = document.getElementById('mbar22');
+  const b25 = document.getElementById('mbar25');
+  b22.style.width = '0'; b25.style.width = '0';
+  b25.style.background = bar25Color;
+  requestAnimationFrame(()=>{
+    setTimeout(()=>{
+      b22.style.width = Math.min(100, m.cob22)+'%';
+      b25.style.width = Math.min(100, m.cob25)+'%';
+    },80);
+  });
+
+  // rede pública x privada
+  const total = m.mat25 || 1;
+  const pubPct = Math.round((m.pub25/total)*100);
+  const privPct = 100-pubPct;
+  document.getElementById('rede-bar').innerHTML = `
+    <div class="rede-pub" style="flex:${pubPct}"></div>
+    <div class="rede-priv" style="flex:${privPct}"></div>
+  `;
+  document.getElementById('rede-labels').innerHTML = `
+    <span><span class="rede-dot pub"></span>Pública: ${fmt(m.pub25)} (${pubPct}%)</span>
+    <span><span class="rede-dot priv"></span>Privada: ${fmt(m.priv25)} (${privPct}%)</span>
+  `;
+
+  // variação
+  const varEl = document.getElementById('modal-var');
+  const varAbs = m.mat25 - m.mat22;
+  if(m.var==null){
+    varEl.textContent = '—'; varEl.style.color = 'var(--cinza3)';
+    document.getElementById('modal-var-abs').textContent = `+${fmt(varAbs)} novas matrículas`;
+  } else if(m.var>0){
+    varEl.textContent = '+'+m.var.toFixed(1).replace('.',',')+' %'; varEl.style.color='var(--verde)';
+    document.getElementById('modal-var-abs').textContent = `+${fmt(varAbs)} novas matrículas`;
+  } else if(m.var<0){
+    varEl.textContent = m.var.toFixed(1).replace('.',',')+' %'; varEl.style.color='var(--vermelho)';
+    document.getElementById('modal-var-abs').textContent = `${fmt(varAbs)} matrículas`;
+  } else {
+    varEl.textContent = '0,0 %'; varEl.style.color='var(--cinza3)';
+    document.getElementById('modal-var-abs').textContent = 'Sem variação';
+  }
+
+  // meta
+  const metaVal = document.getElementById('modal-meta-val');
+  const metaSub = document.getElementById('modal-meta-sub');
+  if(m.metaOK){
+    metaVal.textContent = '✓ Meta atingida'; metaVal.style.color='var(--verde)';
+    metaSub.textContent = `Excede em ${fmtPct(m.cob25-50)} acima do mínimo`;
+  } else {
+    const faltam = m.def50 > 0 ? m.def50 : 0;
+    metaVal.textContent = `Faltam ${fmt(faltam)} vagas`; metaVal.style.color='var(--vermelho)';
+    metaSub.textContent = `Para atingir a meta do PNE (Lei 13.005/2014)`;
+  }
+
+  // comparativo estadual
+  const diff = (m.cob25 - 41.4).toFixed(1);
+  const acima = diff >= 0;
+  document.getElementById('modal-comp').innerHTML = `
+    <div class="comp-icon">${acima ? '📈' : '📉'}</div>
+    <div class="comp-text">
+      Comparado à <strong>média estadual (41,4%)</strong>, ${m.nome} está
+      <strong style="color:${acima?'var(--verde)':'var(--vermelho)'}">${acima?'+':''}${diff} pp ${acima?'acima':'abaixo'}</strong>
+      da cobertura média do Mato Grosso do Sul.
+      ${m.metaOK ? 'Município já atingiu a meta do PNE de 50%.' : `Ainda precisará criar <strong>${fmt(m.def50>0?m.def50:0)} vagas</strong> para atingir a meta.`}
+    </div>
+  `;
+
+  // Gráfico dinâmica demográfica — 2022 e 2025
+  const pop22 = m.cob22 > 0 ? Math.round(m.mat22 / (m.cob22 / 100)) : m.pop;
+  const pop25 = m.pop;
+  const diffPop = pop25 - pop22;
+  const diffMat = m.mat25 - m.mat22;
+
+  const W=520, H=220, PL=72, PR=92, PT=42, PB=38;
+  const cW=W-PL-PR, cH=H-PT-PB;
+  const allV=[pop22, pop25, m.mat22, m.mat25];
+  const minV=Math.min(...allV)*0.85, maxV=Math.max(...allV)*1.08;
+  const scY = v => PT+cH-((v-minV)/(maxV-minV))*cH;
+  const x22 = PL + cW*0.18, x25 = PL + cW*0.82;
+  const popC='#94A3B8', matC='#22C55E', lC='#1E3A5F';
+  const fmtN = n => n.toLocaleString('pt-BR');
+  const sinal = n => (n>0?'+':'')+fmtN(n);
+
+  const yPop22=scY(pop22), yPop25=scY(pop25);
+  const yMat22=scY(m.mat22), yMat25=scY(m.mat25);
+
+  const gap=18; let lPop=yPop25, lMat=yMat25;
+  if(Math.abs(lPop-lMat)<gap){if(pop25>m.mat25){lPop-=gap/2;lMat+=gap/2;}else{lMat-=gap/2;lPop+=gap/2;}}
+
+  const midX=(x22+x25)/2;
+  const midYPop=(yPop22+yPop25)/2-14;
+  const midYMat=(yMat22+yMat25)/2+22;
+
+  document.getElementById('modal-chart-wrap').innerHTML = `
+  <svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"
+       style="width:100%;height:auto;border-radius:12px;background:#F8FAFC;border:1px solid #E2E8F0;">
+    ${[0.25,0.5,0.75].map(t=>{
+      const y=PT+cH*(1-t), v=Math.round(minV+(maxV-minV)*t);
+      return `<line x1="${PL}" y1="${y}" x2="${PL+cW}" y2="${y}" stroke="#E2E8F0" stroke-width="1"/>
+              <text x="${PL-6}" y="${y+4}" text-anchor="end" font-size="10" fill="#94A3B8" font-family="monospace">${fmtN(v)}</text>`;
+    }).join('')}
+    <line x1="${PL}" y1="${PT+cH}" x2="${PL+cW}" y2="${PT+cH}" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="${x22}" y="${PT+cH+16}" text-anchor="middle" font-size="13" font-weight="700" fill="${lC}" font-family="sans-serif">2022</text>
+    <text x="${x25}" y="${PT+cH+16}" text-anchor="middle" font-size="13" font-weight="700" fill="${lC}" font-family="sans-serif">2025</text>
+    <line x1="${x22}" y1="${yPop22}" x2="${x25}" y2="${yPop25}" stroke="${popC}" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="${x22}" y1="${yMat22}" x2="${x25}" y2="${yMat25}" stroke="${matC}" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="${x22}" cy="${yPop22}" r="5" fill="${popC}" stroke="#fff" stroke-width="2"/>
+    <circle cx="${x25}" cy="${yPop25}" r="5" fill="${popC}" stroke="#fff" stroke-width="2"/>
+    <circle cx="${x22}" cy="${yMat22}" r="5" fill="${matC}" stroke="#fff" stroke-width="2"/>
+    <circle cx="${x25}" cy="${yMat25}" r="5" fill="${matC}" stroke="#fff" stroke-width="2"/>
+    <text x="${x22-10}" y="${yPop22+4}" text-anchor="end" font-size="12" font-weight="700" fill="${popC}" font-family="sans-serif">${fmtN(pop22)}</text>
+    <text x="${x22-10}" y="${yMat22+4}" text-anchor="end" font-size="12" font-weight="700" fill="${matC}" font-family="sans-serif">${fmtN(m.mat22)}</text>
+    <text x="${x25+10}" y="${lPop+4}" font-size="12" font-weight="700" fill="${popC}" font-family="sans-serif">${fmtN(pop25)}</text>
+    <text x="${x25+10}" y="${lPop+15}" font-size="9" fill="${popC}" font-family="sans-serif">(Pop. 0–3)</text>
+    <text x="${x25+10}" y="${lMat+4}" font-size="12" font-weight="700" fill="${matC}" font-family="sans-serif">${fmtN(m.mat25)}</text>
+    <text x="${x25+10}" y="${lMat+15}" font-size="9" fill="${matC}" font-family="sans-serif">(Matrículas)</text>
+    <rect x="${midX-52}" y="${midYPop-13}" width="104" height="20" rx="10"
+          fill="${diffPop<=0?'#F1F5F9':'#FEF2F2'}" stroke="${diffPop<=0?'#CBD5E1':'#FCA5A5'}" stroke-width="1"/>
+    <text x="${midX}" y="${midYPop+2}" text-anchor="middle" font-size="11" font-weight="600"
+          fill="${diffPop<=0?'#475569':'#DC2626'}" font-family="sans-serif">${sinal(diffPop)} crianças</text>
+    <rect x="${midX-58}" y="${midYMat-13}" width="116" height="20" rx="10"
+          fill="${diffMat>=0?'#F0FDF4':'#FEF2F2'}" stroke="${diffMat>=0?'#86EFAC':'#FCA5A5'}" stroke-width="1"/>
+    <text x="${midX}" y="${midYMat+2}" text-anchor="middle" font-size="11" font-weight="600"
+          fill="${diffMat>=0?'#15803D':'#DC2626'}" font-family="sans-serif">${sinal(diffMat)} matrículas</text>
+    <circle cx="${PL+10}" cy="${PT-18}" r="5" fill="${popC}"/>
+    <text x="${PL+18}" y="${PT-14}" font-size="11" fill="#475569" font-family="sans-serif">Pop. 0–3 anos (estimada)</text>
+    <circle cx="${PL+155}" cy="${PT-18}" r="5" fill="${matC}"/>
+    <text x="${PL+163}" y="${PT-14}" font-size="11" fill="#475569" font-family="sans-serif">Matrículas (INEP)</text>
+    <text x="${W-PR+40}" y="${PT-14}" font-size="9" fill="#94A3B8" font-family="sans-serif" text-anchor="end">INEP 2022-2025 · IBGE-Datasus</text>
+  </svg>`;
+
+  // Turno integral / parcial
+  const turnoWrap = document.getElementById('modal-turno-wrap');
+  if(m.int25 !== null && m.int25 !== undefined) {
+    const total = m.int25 + m.parc25;
+    const intPct = total>0 ? Math.round((m.int25/total)*100) : 0;
+    const parcPct = 100-intPct;
+    turnoWrap.innerHTML = `
+      <div style="margin-top:.6rem;">
+        <div style="display:flex;height:20px;border-radius:50px;overflow:hidden;gap:2px;">
+          <div style="flex:${m.int25};background:linear-gradient(to right,#3B82F6,#06B6D4);border-radius:50px 0 0 50px;"></div>
+          <div style="flex:${m.parc25};background:linear-gradient(to right,#F97316,#FBBF24);border-radius:0 50px 50px 0;"></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;margin-top:.5rem;font-size:.78rem;color:var(--cinza4);">
+          <span style="display:flex;align-items:center;gap:.4rem;"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#3B82F6"></span>Integral: ${fmtPct2(intPct)}% — ${fmt(m.int25)} matrículas</span>
+          <span style="display:flex;align-items:center;gap:.4rem;">Parcial: ${fmtPct2(parcPct)}% — ${fmt(m.parc25)} matrículas<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#F97316"></span></span>
+        </div>
+        ${intPct<20?`<p style="font-size:.74rem;color:#DC2626;margin-top:.4rem;font-weight:600">⚠️ Alta dependência de turno parcial — apenas ${fmtPct2(intPct)}% das matrículas são em período integral.</p>`:''}
+      </div>`;
+    document.getElementById('modal-turno-section').style.display='block';
+  } else {
+    turnoWrap.innerHTML = '<p style="font-size:.78rem;color:var(--cinza3);margin-top:.4rem;">Dados de turno não disponíveis para este município.</p>';
+    document.getElementById('modal-turno-section').style.display='block';
+  }
+
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function fmtPct2(n){ return Number.isInteger(n)?n:n.toFixed(1); }
+
+// ── Fechar modal
+function fecharModal(){
+  document.getElementById('modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('modal-close').addEventListener('click', fecharModal);
+document.getElementById('modal-overlay').addEventListener('click', e => {
+
+  if(e.target === document.getElementById('modal-overlay')) fecharModal();
+});
+// ── Modal de categoria
+const catInfo = {
+  'Alta (>=50%)':    { titulo:'Categoria Alta — ≥ 50%',    sub:'Municípios que já atingiram a meta do PNE. Atendem ao menos metade das crianças de 0–3 anos.', cor:'#15803D' },
+  'Adequada (40-49%)':{ titulo:'Categoria Adequada — 40% a 49%', sub:'Municípios próximos à meta. Com investimentos pontuais podem atingir 50% nos próximos anos.',  cor:'#2563EB' },
+  'Moderada (30-39%)':{ titulo:'Categoria Moderada — 30% a 39%', sub:'Cobertura intermediária. Atendem entre 30% e 39% das crianças e demandam expansão significativa.', cor:'#4F46E5' },
+  'Critica (<30%)':  { titulo:'Categoria Crítica — abaixo de 30%', sub:'Situação grave. Mais de 7 em cada 10 crianças não têm acesso à creche.',               cor:'#DC2626' }
+};
+
+function abrirCatModal(card){
+  const cat = card.dataset.cat;
+  const info = catInfo[cat];
+  const lista = [...DADOS].filter(d=>d.cat===cat).sort((a,b)=>b.cob25-a.cob25);
+  const maxCob = lista[0]?.cob25 || 1;
+
+  document.getElementById('cat-modal-title').textContent = info.titulo;
+  document.getElementById('cat-modal-sub').textContent = info.sub;
+
+  document.getElementById('cat-mun-list').innerHTML = lista.map((m,i)=>{
+    const barW = Math.round((m.cob25/maxCob)*100);
+    return `<div class="cat-mun-item" onclick="fecharCatModal();setTimeout(()=>abrirModal(DADOS.find(d=>d.nome==='${m.nome.replace(/'/g,"\\'")}'")),200)">
+      <span class="cat-mun-pos">${i+1}</span>
+      <span class="cat-mun-nome">${m.nome}</span>
+      <div class="cat-mun-bar-wrap"><div class="cat-mun-bar" style="width:${barW}%;background:${info.cor}"></div></div>
+      <span class="cat-mun-pct" style="color:${info.cor}">${fmtPct(m.cob25)}</span>
+    </div>`;
+  }).join('');
+
+  document.getElementById('cat-modal-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function fecharCatModal(){
+  document.getElementById('cat-modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.getElementById('cat-modal-close').addEventListener('click', fecharCatModal);
+document.getElementById('cat-modal-overlay').addEventListener('click', e=>{
+  if(e.target===document.getElementById('cat-modal-overlay')) fecharCatModal();
+});
+// ── Retração grid
+const retracaoMuns = DADOS.filter(d=>d.var!==null && d.var<0).sort((a,b)=>a.var-b.var);
+document.getElementById('retracao-grid').innerHTML = retracaoMuns.map(m=>{
+  const cls = catColor[m.cat]||'adequada';
+  return `<div style="background:#fff;border:1px solid #FED7AA;border-left:4px solid #EA580C;border-radius:12px;padding:.9rem 1.1rem;cursor:pointer;transition:box-shadow .15s;"
+               onclick="abrirModal(DADOS.find(d=>d.nome==='${m.nome.replace(/'/g,"\\'")}'))"
+               onmouseover="this.style.boxShadow='0 4px 16px rgba(234,88,12,.15)'" onmouseout="this.style.boxShadow=''">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <span style="font-weight:600;font-size:.88rem;color:var(--azul)">${m.nome}</span>
+      <span style="font-size:.85rem;font-weight:700;color:#DC2626">${m.var.toFixed(1).replace('.',',')}%</span>
+    </div>
+    <div style="margin-top:.3rem;font-size:.75rem;color:var(--cinza4)">
+      ${fmt(m.mat22)} → ${fmt(m.mat25)} matrículas &nbsp;|&nbsp; Cobertura: ${fmtPct(m.cob25)}
+    </div>
+    <div style="margin-top:.3rem;">
+      <span class="rfcat badge-cat badge-${cls}" style="font-size:.65rem">${catLabel[m.cat]||m.cat}</span>
+    </div>
+  </div>`;
+}).join('');
+
+// ── Alerta grid (retração + abaixo da média + cat crítica ou moderada)
+const alertaMuns = DADOS.filter(d=>
+  d.var!==null && d.var<0 &&
+  d.cob25 < 41.4 &&
+  (d.cat==='Critica (<30%)' || d.cat==='Moderada (30-39%)')
+).sort((a,b)=>a.cob25-b.cob25);
+document.getElementById('alerta-grid').innerHTML = alertaMuns.map(m=>{
+  const cls = catColor[m.cat]||'moderada';
+  const varStr = m.var.toFixed(1).replace('.',',');
+  const faltam = m.def50>0?m.def50:0;
+  return `<div style="background:rgba(255,255,255,.06);border:1px solid rgba(248,113,113,.3);border-left:4px solid #F87171;border-radius:12px;padding:1rem 1.2rem;cursor:pointer;transition:background .15s;"
+               onclick="abrirModal(DADOS.find(d=>d.nome==='${m.nome.replace(/'/g,"\\'")}'))"
+               onmouseover="this.style.background='rgba(255,255,255,.1)'" onmouseout="this.style.background='rgba(255,255,255,.06)'">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+      <span style="font-weight:700;font-size:.9rem;color:#fff">${m.nome}</span>
+      <span class="rfcat badge-cat badge-${cls}" style="font-size:.65rem;flex-shrink:0;margin-left:.5rem">${catLabel[m.cat]||m.cat}</span>
+    </div>
+    <div style="margin-top:.6rem;display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem;text-align:center;">
+      <div style="background:rgba(255,255,255,.08);border-radius:8px;padding:.4rem .3rem;">
+        <div style="font-family:var(--fonte-titulo);font-size:1.1rem;color:#F87171">${fmtPct(m.cob25)}</div>
+        <div style="font-size:.65rem;color:rgba(255,255,255,.45)">Cobertura</div>
+      </div>
+      <div style="background:rgba(255,255,255,.08);border-radius:8px;padding:.4rem .3rem;">
+        <div style="font-family:var(--fonte-titulo);font-size:1.1rem;color:#FBBF24">${varStr}%</div>
+        <div style="font-size:.65rem;color:rgba(255,255,255,.45)">Variação</div>
+      </div>
+      <div style="background:rgba(255,255,255,.08);border-radius:8px;padding:.4rem .3rem;">
+        <div style="font-family:var(--fonte-titulo);font-size:1.1rem;color:#60A5FA">${fmt(faltam)}</div>
+        <div style="font-size:.65rem;color:rgba(255,255,255,.45)">Vagas p/ meta</div>
+      </div>
+    </div>
+  </div>`;
+}).join('') || '<p style="color:rgba(255,255,255,.4);font-size:.88rem">Nenhum município atende a todos os critérios simultaneamente.</p>';
+
+
+const defModalConfig = {
+  total: {
+    titulo: '📊 Déficit total de vagas por município',
+    sub: 'Crianças de 0–3 anos sem matrícula em creche (Pop. – Matrículas 2025)',
+    lista: () => [...DADOS].sort((a,b)=>b.def-a.def),
+    valor: m => fmt(m.def),
+    cor: m => '#F97316',
+    label: 'sem vaga'
+  },
+  meta: {
+    titulo: '🎯 Vagas necessárias para atingir a meta de 50%',
+    sub: 'Municípios abaixo de 50% e quantas matrículas precisam criar',
+    lista: () => [...DADOS].filter(d=>d.def50>0).sort((a,b)=>b.def50-a.def50),
+    valor: m => fmt(m.def50),
+    cor: m => '#3B82F6',
+    label: 'vagas p/ meta'
+  },
+  pop: {
+    titulo: '👶 População-meta por município',
+    sub: 'Pop. 0–3 anos × 50% — número de vagas que cada município precisaria ter',
+    lista: () => [...DADOS].sort((a,b)=>b.pop-a.pop),
+    valor: m => fmt(Math.round(m.pop*0.5)),
+    cor: m => '#D97706',
+    label: 'vagas-meta'
+  },
+  abaixo: {
+    titulo: '⚠️ Municípios abaixo da meta de 50%',
+    sub: '63 municípios que ainda não atingiram a meta do PNE, ordenados por cobertura',
+    lista: () => [...DADOS].filter(d=>d.cob25<50).sort((a,b)=>b.cob25-a.cob25),
+    valor: m => fmtPct(m.cob25),
+    cor: m => barColorByPct(m.cob25),
+    label: 'cobertura'
+  }
+};
+
+let defModalTipo = 'total';
+
+function renderDefModal(filtro=''){
+  const cfg = defModalConfig[defModalTipo];
+  const lista = cfg.lista().filter(m=>
+    !filtro || m.nome.toLowerCase().includes(filtro.toLowerCase())
+  );
+  const maxVal = cfg.lista()[0];
+  document.getElementById('def-modal-list').innerHTML = lista.map((m,i)=>{
+    const cor = cfg.cor(m);
+    return `<div class="rank-full-row" onclick="fecharDefModal();setTimeout(()=>abrirModal(DADOS.find(d=>d.nome==='${m.nome.replace(/'/g,"\\'")}'")),200)">
+      <span class="rfpos">${i+1}º</span>
+      <span class="rfnome">${m.nome}</span>
+      <span class="rfpct" style="color:${cor};min-width:90px;text-align:right">${cfg.valor(m)}</span>
+      <span style="font-size:.7rem;color:var(--cinza3);white-space:nowrap">${cfg.label}</span>
+    </div>`;
+  }).join('') || '<p style="text-align:center;color:var(--cinza3);padding:2rem">Nenhum município encontrado.</p>';
+}
+
+function abrirDeficitModal(tipo){
+  defModalTipo = tipo;
+  const cfg = defModalConfig[tipo];
+  document.getElementById('def-modal-title').textContent = cfg.titulo;
+  document.getElementById('def-modal-sub').textContent = cfg.sub;
+  document.getElementById('def-modal-busca').value = '';
+  renderDefModal();
+  document.getElementById('def-modal-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(()=>document.getElementById('def-modal-busca').focus(),300);
+}
+
+function fecharDefModal(){
+  document.getElementById('def-modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('def-modal-close').addEventListener('click', fecharDefModal);
+document.getElementById('def-modal-overlay').addEventListener('click', e=>{
+  if(e.target===document.getElementById('def-modal-overlay')) fecharDefModal();
+});
+document.getElementById('def-modal-busca').addEventListener('input', e=>{
+  renderDefModal(e.target.value);
+});
+
+
+const barColorByPct = p => p>=50?'#22C55E':p>=40?'#3B82F6':p>=30?'#6366F1':'#EF4444';
+
+function renderRankingCompleto(filtro=''){
+  const lista = rankingGlobal.filter(m=>
+    !filtro || m.nome.toLowerCase().includes(filtro.toLowerCase())
+  );
+  const maxCob = rankingGlobal[0].cob25;
+  document.getElementById('rank-full-list').innerHTML = lista.map((m,i)=>{
+    const pos = rankingGlobal.indexOf(m)+1;
+    const posClass = pos===1?'ouro':pos===2?'prata':pos===3?'bronze':'';
+    const barW = Math.round((m.cob25/maxCob)*100);
+    const cor = barColorByPct(m.cob25);
+    const catCls = catColor[m.cat]||'adequada';
+    const catLb = catLabel[m.cat]||m.cat;
+    return `<div class="rank-full-row" onclick="fecharRankingCompleto();setTimeout(()=>abrirModal(DADOS.find(d=>d.nome==='${m.nome.replace(/'/g,"\\'")}'")),200)">
+      <span class="rfpos ${posClass}">${pos}º</span>
+      <span class="rfnome">${m.nome}</span>
+      <div class="rfbar-wrap"><div class="rfbar" style="width:${barW}%;background:${cor}"></div></div>
+      <span class="rfpct" style="color:${cor}">${fmtPct(m.cob25)}</span>
+      <span class="rfcat badge-cat badge-${catCls}">${catLb}</span>
+    </div>`;
+  }).join('') || '<p style="text-align:center;color:var(--cinza3);padding:2rem">Nenhum município encontrado.</p>';
+}
+
+function abrirRankingCompleto(){
+  document.getElementById('rank-full-busca').value = '';
+  renderRankingCompleto();
+  document.getElementById('rank-full-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(()=>document.getElementById('rank-full-busca').focus(),300);
+}
+
+function fecharRankingCompleto(){
+  document.getElementById('rank-full-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('rank-full-close').addEventListener('click', fecharRankingCompleto);
+document.getElementById('rank-full-overlay').addEventListener('click', e=>{
+  if(e.target===document.getElementById('rank-full-overlay')) fecharRankingCompleto();
+});
+document.getElementById('rank-full-busca').addEventListener('input', e=>{
+  renderRankingCompleto(e.target.value);
+});
+document.addEventListener('keydown', e=>{
+  if(e.key==='Escape'){ fecharModal(); fecharCatModal(); fecharRankingCompleto(); fecharDefModal(); }
+});
+</script>
+</body>
+</html>
